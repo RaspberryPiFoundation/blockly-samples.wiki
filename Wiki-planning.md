@@ -1,0 +1,27 @@
+This page is meant to help plan how the wiki will be set up and organized. It is not meant to stick around forever, but be around temporarily until a minimum viable wiki is completed.
+
+If there is somewhere better to store this I'm happy to delete it. -- Beka
+
+### CONTRIBUTING Research
+* https://github.com/toggl/toggl-button/blob/master/.github/CONTRIBUTING.md and https://github.com/toggl/toggl-button/wiki/Adding-new-integrations
+   * I think this may be good resources because the toggl-button repo is also essentially a collection of plugins.
+   * The difference is they're pretty much like "all commers are welcome!" where this repo wants to be a little more selective.
+   * I like how the tutorial walks you through all the steps for creating a new integration. I'm not sure if that's necessary, or even possible given how different plugins here may be. But I do think it's interesting that it worked for them.
+* https://docs.readthedocs.io/en/stable/contribute.html
+   * They're [Contributing to Developement](https://docs.readthedocs.io/en/stable/contribute.html#contributing-to-development) section is very friendly and to-the-point.
+   * They're [issue triage](https://docs.readthedocs.io/en/stable/contribute.html#initial-triage) documentation is also clear and helpful.
+   * I like how they reference [contribution-guide.org](http://www.contribution-guide.org/#contributing-changes).
+* https://github.com/microsoft/calculator/blob/master/CONTRIBUTING.md
+   * I feel like this one is a bit boring, it doesn't make me want to contribute.
+   * It does include lots of the important information I need though: where to find issues, how to get started, what the PR process will be like.
+* https://www.writethedocs.org/guide/contributing/
+   * This definitely has a tone that I like, but it feels a little bit disorganized.
+   * When reading this I wonder: where is your repo? how do I find stuff to work on? I don't feel like I'm ready to contribute.
+* https://github.com/atom/atom/blob/master/CONTRIBUTING.md
+   * I think this guide is really good and thorough!
+   * I don't appreciate how much detail they go into about submitting issues. I feel like your issue template should contain all the info a person needs to submit one. If it doesn't, you might be asking a bit much.
+   * I'm am not in favor of fancy commit messages. I think that people should focus on writing a good PR rather than spending time on long commit messages. But I could be wrong here.
+* https://github.com/rails/rails/blob/master/CONTRIBUTING.md
+   * I am personally not a fan of this guide. The bolded questions about "did you already do x" seem a bit abbrasive.
+   * I think that they may have gone a bit bullet happy. I know... I'm writing a giant bullet-list right now, but this is for planning, not trying to welcome new peeps. I feel like having everything be a bullet made reading it feel abrupt.
+
