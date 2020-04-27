@@ -40,17 +40,22 @@ We will likely need more process but this is a start.
 ### Ready to be written
 - How to write a good bug
   - Can + should borrow liberally from other open source projects
+  - :grey_question: I'm not sure if this needs a page or not. My thinking goes: If people are reporting a bug, most likely they're going to go straight to the issue template. So your issue template should include everything they need to know to write a good bug. This could be influenced by my personal experience, I rarely read wiki pages on how to write good bugs haha. --Beka
 - How to write a good PR
   - Can + should borrow liberally from other open source projects
+  - :grey_question: Similar thoughts to my above comment. I could definitely see the use of a page about things like expectations for tests and documentation though. (which people should do before putting up a PR) --Beka
 - Review process description
   - Can possibly merge with "how to write a good PR"
+  - :grey_exclamation: To be clear I definitely think this section is a good idea! --Beka
 - Compatibility for plugins
   - Should work on all major browsers
   - Use browserslist section in package.json
 - Guidelines on using Blockly APIs
   - Don't use private or package functions
   - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
+  - :grey_question: Do you think this should be combined with the styleguide? Or separate? I think both would work well. --Beka
 - Overview of issue labels
+  - :grey_exclamation: I'll give this one a shot! --Beka
 
 ### Needs decisions from Blockly team
 - Publishing cadence
