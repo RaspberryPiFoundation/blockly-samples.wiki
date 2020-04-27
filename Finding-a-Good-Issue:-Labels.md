@@ -7,7 +7,7 @@ This page is meant to explain how issues in this repository are labeled. The pla
 
 Lables are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
 
-For this repository, adding new tags to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
+For this repository, adding new labels to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
 
 :arrow_right: For more information about using labels see [Filtering issues and pull requests](https://help.github.com/en/github/managing-your-work-on-github/filtering-issues-and-pull-requests-by-labels).
 
@@ -33,30 +33,30 @@ Working on a widely-used repo can be a sensative process, and some issues can be
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|bug|
-|feature request|
-|question|
+|[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)| |![](http://via.placeholder.com/50/d73a4a/d73a4a)
+|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)| |![](http://via.placeholder.com/50/f76068/f76068)
+|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)| |![](http://via.placeholder.com/50/f5796e/f5796e)
 
 ### Category
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|codelab|
-|example|
-|plugin|
+|[codelab](https://github.com/google/blockly-samples/labels/category%3A%20codelab)| |![](http://via.placeholder.com/50/bafcab/bafcab)
+|[example](https://github.com/google/blockly-samples/labels/category%3A%20example)| |![](http://via.placeholder.com/50/7de097/7de097)
+|[plugin](https://github.com/google/blockly-samples/labels/category%3A%20plugin)| |![](http://via.placeholder.com/50/69ef8b/69ef8b)
 
 ### Project
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|dev tools|
-|field date|
-|field slider|
-|plugin workspace search|
+|[dev tools](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20dev-tools)| |![](http://via.placeholder.com/50/a885d1/a885d1)
+|[field date](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20field-date)| |![](http://via.placeholder.com/50/930ed1/930ed1)
+|[field slider](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20field-slider)| |![](http://via.placeholder.com/50/f74fe9/f74fe9)
+|[plugin workspace search](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20plugin-workspace-search)| |![](http://via.placeholder.com/50/f716c2/f716c2)
 
 ### Other
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|triage|
-|duplicate|
+|[triage](https://github.com/google/blockly-samples/labels/triage)| |![](http://via.placeholder.com/50/3ee8ce/3ee8ce)
+|[duplicate](https://github.com/google/blockly-samples/labels/duplicate)| |![](http://via.placeholder.com/50/cfd3d7/cfd3d7)
