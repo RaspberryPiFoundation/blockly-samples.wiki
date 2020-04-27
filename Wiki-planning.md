@@ -25,3 +25,40 @@ If there is somewhere better to store this I'm happy to delete it. -- Beka
    * I am personally not a fan of this guide. The bolded questions about "did you already do x" seem a bit abbrasive.
    * I think that they may have gone a bit bullet happy. I know... I'm writing a giant bullet-list right now, but this is for planning, not trying to welcome new peeps. I feel like having everything be a bullet made reading it feel abrupt.
 
+## Process for writing pages
+
+Draft->needs review->draft->needs review->published
+
+For draft pages, put an "under construction" section in at the top (:warning: :construction: This page is under construction! :construction: :warning:)
+
+For needs review pages, put a "needs review" section in at the top (:interrobang: Needs review :interrobang: )
+
+We will likely need more process but this is a start.
+
+## Pages we need
+
+### Ready to be written
+- How to write a good bug
+  - Can + should borrow liberally from other open source projects
+- How to write a good PR
+  - Can + should borrow liberally from other open source projects
+- Review process description
+  - Can possibly merge with "how to write a good PR"
+- Compatibility for plugins
+  - Should work on all major browsers
+  - Use browserslist section in package.json
+- Guidelines on using Blockly APIs
+  - Don't use private or package functions
+  - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
+- Overview of issue labels
+
+### Needs decisions from Blockly team
+- Publishing cadence
+- What is a codelab?
+- Codelab style guide
+- What is an example?
+- Example style guide
+- First-party vs third-party plugins
+- How to write and run tests for plugins
+- Style guide for plugins
+
