@@ -67,3 +67,7 @@ We will likely need more process but this is a start.
 - How to write and run tests for plugins
 - Style guide for plugins
 
+### Talk
+
+:grey_question: Are we doing sentence case for doc pages? Or are we doing title case? I don't have a preference I'm just wondering what you would prefer.
+
