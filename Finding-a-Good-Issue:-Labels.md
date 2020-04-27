@@ -10,3 +10,20 @@ Lables are a cool feature of GitHub that allow you to filter issues and pull req
 For this repository, adding new tags to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
 
 :arrow_right: For more information about using labels see [Filtering issues and pull requests](https://help.github.com/en/github/managing-your-work-on-github/filtering-issues-and-pull-requests-by-labels).
+
+### Size
+
+Some issues are bite-sized and beautiful, while others could take weeks to defeat. These labels help you tell how much work an issue will probably take. 
+
+|Label|Description|Colour|
+|:-|:-|:-|
+|[good-first-issue](https://github.com/google/blockly-samples/labels/good%20first%20issue)|These issues are great for people who are new to the repository. They should take less than half a day's work and require limited familiarity with the code base.|![](http://via.placeholder.com/50/7057ff/7057ff)|
+
+### Jurisdiction
+
+Working on a widely-used repo can be a sensative process, and some issues can be more dangerous than others. These labels help you tell which issues are are open for contribution, and which issues to steer clear of.
+
+|Label|Description|Colour|
+|:-|:-|:-|
+|[help-wanted](https://github.com/google/blockly-samples/labels/help%20wanted)|These issues are reserved for contributors. Often they are features the core team think would be useful, but don't have time to implement. This is a good place to find fun creative projects!|![](http://via.placeholder.com/50/008672/008672)|
+|
