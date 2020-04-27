@@ -29,8 +29,34 @@ Working on a widely-used repo can be a sensative process, and some issues can be
 |[internal](https://github.com/google/blockly-samples/labels/internal)|These issues are reserved for members of the core team. Often they are sensative or complex bugs that need special discussion. It's best to steer clear of these because the situation around them can change rapidly!|![](http://via.placeholder.com/50/bcc2cc/bcc2cc)|
 |[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22help+wanted%22+-label%3A%22internal%22)|Issues that have neither label can be fixed by contributors *and* members of the core team. If you see an unlabeled issue that seems interesting to you, go ahead and take it!|
 
-### Types
+### Type
 
-### Categories
+|Label|Description|Colour|
+|:-|:-|:-|
+|bug|
+|feature request|
+|question|
 
-### Projects
+### Category
+
+|Label|Description|Colour|
+|:-|:-|:-|
+|codelab|
+|example|
+|plugin|
+
+### Project
+
+|Label|Description|Colour|
+|:-|:-|:-|
+|dev tools|
+|field date|
+|field slider|
+|plugin workspace search|
+
+### Other
+
+|Label|Description|Colour|
+|:-|:-|:-|
+|triage|
+|duplicate|
