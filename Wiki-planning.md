@@ -54,7 +54,7 @@ We will likely need more process but this is a start.
   - Don't use private or package functions
   - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
   - :grey_question: Do you think this should be combined with the styleguide? Or separate? I think both would work well. --Beka
-- Overview of issue labels
+- [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - :grey_exclamation: I'll give this one a shot! --Beka
 
 ### Needs decisions from Blockly team
