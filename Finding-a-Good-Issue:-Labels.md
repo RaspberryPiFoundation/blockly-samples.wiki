@@ -42,9 +42,9 @@ This repository contains a few different kinds of projects, with a few different
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[codelab](https://github.com/google/blockly-samples/labels/category%3A%20codelab)|These issues relate to Blockly [codelabs](TODO), a suite of interactive tutorials.|![](http://via.placeholder.com/50/bafcab/bafcab)
-|[example](https://github.com/google/blockly-samples/labels/category%3A%20example)|These issues relate to Blockly [examples](TODO), a set of self-contained demos showcasing how to include and extend Blockly.|![](http://via.placeholder.com/50/7de097/7de097)
-|[plugin](https://github.com/google/blockly-samples/labels/category%3A%20plugin)|These issues relate to Blockly [plugins](), a collection of extensions that add functionality Blockly.|![](http://via.placeholder.com/50/69ef8b/69ef8b)
+|[codelab](https://github.com/google/blockly-samples/labels/category%3A%20codelab)|These issues relate to Blockly [codelabs](https://github.com/google/blockly-samples/wiki/Repository-Structure#codelabs), a suite of interactive tutorials.|![](http://via.placeholder.com/50/bafcab/bafcab)
+|[example](https://github.com/google/blockly-samples/labels/category%3A%20example)|These issues relate to Blockly [examples](https://github.com/google/blockly-samples/wiki/Repository-Structure#examples), a set of self-contained demos showcasing how to include and extend Blockly.|![](http://via.placeholder.com/50/7de097/7de097)
+|[plugin](https://github.com/google/blockly-samples/labels/category%3A%20plugin)|These issues relate to Blockly [plugins](https://github.com/google/blockly-samples/wiki/Repository-Structure#plugins), a collection of extensions that add functionality Blockly.|![](http://via.placeholder.com/50/69ef8b/69ef8b)
 
 ### Project
 
@@ -73,5 +73,3 @@ As with any collection of things, there are a few odd-balls you should also know
 This page is meant to explain how issues in this repository are labeled. The plan is to include the label name, a description, and the color. It'll likely look like how [terasology](https://github.com/MovingBlocks/Terasology/wiki/Labelling-Issues-and-Pull-Request) handles this. --Beka
 
 Right now this is pretty focussed on people who want to fix bugs, it may need some edits to appeal to people who want to reproduce them --Beka
-
-TODO: Need to connect the category label links to their individual doc pages.
