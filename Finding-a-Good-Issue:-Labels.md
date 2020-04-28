@@ -3,6 +3,8 @@
 ### Talk
 This page is meant to explain how issues in this repository are labeled. The plan is to include the label name, a description, and the color. It'll likely look like how [terasology](https://github.com/MovingBlocks/Terasology/wiki/Labelling-Issues-and-Pull-Request) handles this. --Beka
 
+Right now this is pretty focussed on people who want to fix bugs, it may need some edits to appeal to people who want to reproduce them --Beka
+
 -----
 
 Lables are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
@@ -31,10 +33,12 @@ Working on a widely-used repo can be a sensative process, and some issues can be
 
 ### Type
 
+Different issues require different responses. Some only require editing a few lines of code, while others need lots of design and discussion. These labels tell you what kind of issue an issue is, at a glance.
+
 |Label|Description|Colour|
 |:-|:-|:-|
-|[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)| |![](http://via.placeholder.com/50/d73a4a/d73a4a)
-|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)| |![](http://via.placeholder.com/50/f76068/f76068)
+|[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)|These issues document a problem with the codebase. They often take some debugging to diagnose what's causing the problem, but some can be fixed in a wink. If you like digging deep to learn how the code ticks, these will be great issues for you.|![](http://via.placeholder.com/50/d73a4a/d73a4a)
+|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to be added. These can apply to the repository as a whole, or |![](http://via.placeholder.com/50/f76068/f76068)
 |[question](https://github.com/google/blockly-samples/labels/type%3A%20question)| |![](http://via.placeholder.com/50/f5796e/f5796e)
 
 ### Category
