@@ -30,7 +30,7 @@ Working on a widely-used repo can be a sensative process, and some issues can be
 |Label|Description|Colour|
 |:-|:-|:-|
 |[help wanted](https://github.com/google/blockly-samples/labels/help%20wanted)|These issues are reserved for contributors. Often they are features the core team think would be useful, but don't have time to implement. This is a good place to find fun creative projects!|![](http://via.placeholder.com/50/008672/008672)|
-|[internal](https://github.com/google/blockly-samples/labels/internal)|These issues are reserved for members of the core team. Often they are sensative or complex bugs that need special discussion. It's best to steer clear of these because the situation around them can change rapidly!|![](http://via.placeholder.com/50/bcc2cc/bcc2cc)|
+|[internal](https://github.com/google/blockly-samples/labels/internal)|These issues are reserved for members of the core team. Often they are sensative or complex bugs that need special discussion. It's best to steer clear of these because the situation around them could change rapidly!|![](http://via.placeholder.com/50/bcc2cc/bcc2cc)|
 |[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22help+wanted%22+-label%3A%22internal%22)|Issues that have neither label can be fixed by contributors *and* members of the core team. If you see an unlabeled issue that seems interesting to you, go ahead and take it!|
 
 ### Type
@@ -40,8 +40,8 @@ Different issues require different responses. Some only require editing a few li
 |Label|Description|Colour|
 |:-|:-|:-|
 |[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)|These issues document a problem with the codebase. They often take some debugging to diagnose what's causing the problem, but some can be fixed in a wink. If you like digging deep to learn how the code ticks, these will be great issues for you.|![](http://via.placeholder.com/50/d73a4a/d73a4a)
-|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to have added. These can apply to the repository as a whole, or to an individual project. If you like fleshing out design ideas and adding new functionality, these could be the perfect issues for you.|![](http://via.placeholder.com/50/f76068/f76068)
-|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)|These issues document a question someone has about the codebase. Generally these questions are redirected to the [developer forum](https://groups.google.com/forum/#!forum/blockly), but if you see one you feel you could help with feel free to jump in and respond.|![](http://via.placeholder.com/50/f5796e/f5796e)
+|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to have added. This can apply to the repository as a whole, or to an individual project. If you like fleshing out design ideas and adding new functionality, these could be the perfect issues for you.|![](http://via.placeholder.com/50/f76068/f76068)
+|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)|These issues document a question someone has about the codebase. Generally these questions are redirected to the [developer forum](https://groups.google.com/forum/#!forum/blockly), but if you see a question you feel you could help with feel free to jump in and respond.|![](http://via.placeholder.com/50/f5796e/f5796e)
 
 ### Category
 
@@ -72,5 +72,5 @@ As with any collection of things, there are a few odd-balls you should also know
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[triage](https://github.com/google/blockly-samples/labels/triage)|These issues have yet to be properly labeled by the core team. They may include a simple label like [bug](https://github.com/google/blockly-samples/labels/type%3A%20bug) or [feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request), but it is likely that more labels will be added soon.|![](http://via.placeholder.com/50/3ee8ce/3ee8ce)
+|[triage](https://github.com/google/blockly-samples/labels/triage)|These issues have yet to be properly labeled by the core team. Issues with this label may already include a simple label like [bug](https://github.com/google/blockly-samples/labels/type%3A%20bug) or [feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request), but it is likely that more labels will be added soon.|![](http://via.placeholder.com/50/3ee8ce/3ee8ce)
 |[duplicate](https://github.com/google/blockly-samples/labels/duplicate)|These issues document a problem, request, or question that is already covered by another issue. This label tells you that you should not reply to this issue, but instead reply to the original issue.|![](http://via.placeholder.com/50/cfd3d7/cfd3d7)
