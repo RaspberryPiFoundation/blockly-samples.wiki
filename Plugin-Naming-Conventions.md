@@ -32,5 +32,7 @@ Generic Plugin: @blockly/plugin-
 ***
 ## Talk
 :octopus: Needs cleanup: standardizing all descriptions into the same format.
+
 :octopus: Needs addition: links for examples
+
 :octopus: Needs addition: links to searches on npm for each category
