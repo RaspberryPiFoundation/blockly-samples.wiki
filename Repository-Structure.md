@@ -23,3 +23,7 @@ Plugins are self-contained pieces of code that add functionality to Blockly. Plu
 ![](images/repository-structure/Plugin.png)
 
 The [plugins directory](https://github.com/google/blockly-samples/tree/master/plugins) has one folder per plugin. Each plugin has a `src` directory, where the code is contained, and a `test` directory, where a demo page lives. The also contain a `README.md` file, which gives developers information about what the plugin does, and how to use it.
+
+### Talk
+
+:grey_exclamation: I added some pictures, how do you feel about them? I'm not sure if they work. --Beka
