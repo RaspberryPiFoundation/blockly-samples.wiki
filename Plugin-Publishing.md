@@ -1,5 +1,7 @@
 :interrobang: Needs Review :interrobang: 
 
+:grey_exclamation: This looks awesome! :boom: Final that.
+
 ***
 
 The Blockly team uses [Lerna](https://lerna.js.org/) to manage versioning and publishing for all plugins. 
