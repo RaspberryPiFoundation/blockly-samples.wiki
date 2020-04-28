@@ -1,14 +1,19 @@
 
-There are three main sections:
+This repository contains a few different categories of projects. This page is meant to help you understand where the different categories live, and what each project in a category might contain.
 
-**Codelabs** are interactive tutorials that are written in markdown syntax and published at [blocklycodelabs.dev](https://blocklycodelabs.dev). Codelabs mix natural language, code samples, and screenshots. The target user is following along and running the code as they read.
+### Codelabs
+Codelabs are interactive tutorials that are written in markdown syntax and published at [blocklycodelabs.dev](https://blocklycodelabs.dev). Codelabs mix natural language, code samples, and screenshots to create a more interesting tutorial experience. The target user is following along and running the code as they read.
 
-The codelabs directory has a [template](https://github.com/google/blockly-samples/blob/master/codelabs/template.md) and one folder per codelab. Each codelab's folder contains the codelab (as a markdown file), and all associated assets (pngs, gif, etc).
+The [codelabs directory](https://github.com/google/blockly-samples/blob/master/codelabs) has a [template](https://github.com/google/blockly-samples/blob/master/codelabs/template.md) and one folder per codelab. Each codelab's folder contains the codelab's markdown file, and all of the codelab's assets (pngs, gifs, etc).
 
-**Examples** are self-contained sample projects demonstrating techniques to include and extend the Blockly library. Examples contain mostly code and a demo web page. Example code should be extremely well-commented to make it easy to copy. The target user may be reading the code, running it locally, or copying code snippets.
+### Examples
+Examples are self-contained sample projects demonstrating techniques to include and extend the Blockly library. They usually consist of a demo web page, and some supporting code. While Codelabs walk you through building something step-by-step, Examples show you a finished product, and allow you to explore it at your own pace.
 
-The examples directory has one folder per example. Each example can be run with `npm install && npm run start`, and has a `README.md` file with additional context or instructions.
+Example code is meant to be extremely well-commented so that it is easy to copy. The target user may be reading the code, running it locally, or copying code snippets.
 
-**Plugins** are self-contained pieces of code that add functionality to Blockly. Plugins can add fields, define themes, create renderers, and much more. The target user is a developer who finds and uses the plugin through npm. Plugins defined in this repository are *first-party* plugins, which means that they are supported by the Blockly team.
+The [examples directory](https://github.com/google/blockly-samples/tree/master/examples) has one folder per example. Each example can be run with `npm install && npm run start`, and has a `README.md` file with additional context or instructions.
 
-The plugins directory has one folder per plugin. To set up a new plugin based on one of the existing templates, use [@blockly/create-package](https://www.npmjs.com/package/@blockly/create-package).
+### Plugins
+Plugins are self-contained pieces of code that add functionality to Blockly. Plugins can add fields, define themes, create renderers, and much more. The target user is a developer who finds and uses the plugin through npm. Plugins defined in this repository are *first-party* plugins, which means that they are supported by the Blockly team.
+
+The [plugins directory](https://github.com/google/blockly-samples/tree/master/plugins) has one folder per plugin. Each plugin has a `src` directory, where the code is contained, and a `test` directory, where a demo page lives. The also contain a `README.md` file, which gives developers information about what the plugin does, and how to use it.
