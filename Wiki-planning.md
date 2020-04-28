@@ -1,7 +1,5 @@
 This page is meant to help plan how the wiki will be set up and organized. It is not meant to stick around forever, but be around temporarily until a minimum viable wiki is completed.
 
-If there is somewhere better to store this I'm happy to delete it. -- Beka
-
 ### CONTRIBUTING Research
 * https://github.com/toggl/toggl-button/blob/master/.github/CONTRIBUTING.md and https://github.com/toggl/toggl-button/wiki/Adding-new-integrations
    * I think this may be good resources because the toggl-button repo is also essentially a collection of plugins.
