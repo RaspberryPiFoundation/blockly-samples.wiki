@@ -73,6 +73,8 @@ We will likely need more process but this is a start.
 ### Talk
 
 :grey_question: Are we doing sentence case for doc pages? Or are we doing title case? I don't have a preference I'm just wondering what you would prefer.
+
 :octopus: Title case. --Rachel
+
 :octopus: I'll preface my comments with an octopus, and delete them as questions get resolved or sections get written.
 
