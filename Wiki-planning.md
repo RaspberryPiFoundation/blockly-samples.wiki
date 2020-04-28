@@ -41,7 +41,7 @@ We will likely need more process but this is a start.
   - Can + should borrow liberally from other open source projects
   - :grey_question: I'm not sure if this needs a page or not. My thinking goes: If people are reporting a bug, most likely they're going to go straight to the issue template. So your issue template should include everything they need to know to write a good bug. This could be influenced by my personal experience, I rarely read wiki pages on how to write good bugs haha. --Beka
   - :octopus: I want to include it, and possibly borrow from it or reference it in `CONTRIBUTING.md`. It's a pretty common thing to have, and helps keep the template slimmer. Having it written down especially helps if we're trying to explain why a given bug report is not helpful enough.  Same logic for the good pull requests.  --Rachel
-  - :grey_exclamation: Sounds good! --Beka
+  - :grey_exclamation: Sounds good! I like your point about being able to reference it, I hadn't thought about it from that angle. --Beka
 - How to write a good PR
   - Can + should borrow liberally from other open source projects
 - Review process description
