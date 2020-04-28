@@ -24,6 +24,7 @@ If there is somewhere better to store this I'm happy to delete it. -- Beka
 * https://github.com/rails/rails/blob/master/CONTRIBUTING.md
    * I am personally not a fan of this guide. The bolded questions about "did you already do x" seem a bit abbrasive.
    * I think that they may have gone a bit bullet happy. I know... I'm writing a giant bullet-list right now, but this is for planning, not trying to welcome new peeps. I feel like having everything be a bullet made reading it feel abrupt.
+   * :octopus: I agree, this one is much less friendly. Not the tone that we want to strike. --Rachel
 
 ## Process for writing pages
 
@@ -41,6 +42,7 @@ We will likely need more process but this is a start.
 - How to write a good bug
   - Can + should borrow liberally from other open source projects
   - :grey_question: I'm not sure if this needs a page or not. My thinking goes: If people are reporting a bug, most likely they're going to go straight to the issue template. So your issue template should include everything they need to know to write a good bug. This could be influenced by my personal experience, I rarely read wiki pages on how to write good bugs haha. --Beka
+  - :octopus: I want to include it, and possibly borrow from it or reference it in `CONTRIBUTING.md`. It's a pretty common thing to have, and helps keep the template slimmer. Having it written down especially helps if we're trying to explain why a given bug report is not helpful enough.  Same logic for the good pull requests.  --Rachel
 - How to write a good PR
   - Can + should borrow liberally from other open source projects
   - :grey_question: Similar thoughts to my above comment. I could definitely see the use of a page about things like expectations for tests and documentation though. (which people should do before putting up a PR) --Beka
@@ -54,6 +56,7 @@ We will likely need more process but this is a start.
   - Don't use private or package functions
   - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
   - :grey_question: Do you think this should be combined with the styleguide? Or separate? I think both would work well. --Beka
+  - :octopus: I think it should be separate, but possibly have a pointer to it in the style guide. It will apply for all three sections (plugins, examples, and codelabs) instead of just plugins. --Rachel
 - [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - :grey_exclamation: I'll give this one a shot! --Beka
 
@@ -70,4 +73,6 @@ We will likely need more process but this is a start.
 ### Talk
 
 :grey_question: Are we doing sentence case for doc pages? Or are we doing title case? I don't have a preference I'm just wondering what you would prefer.
+:octopus: Title case. --Rachel
+:octopus: I'll preface my comments with an octopus, and delete them as questions get resolved or sections get written.
 
