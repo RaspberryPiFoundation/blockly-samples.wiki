@@ -1,8 +1,4 @@
-:interrobang: Needs review :interrobang:
-
----
-
-Lables are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
+Labels are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
 
 For this repository, adding new labels to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
 
@@ -22,13 +18,13 @@ Working on a widely-used repo can be a sensitive process, and some issues can be
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[help wanted](https://github.com/google/blockly-samples/labels/help%20wanted)|These issues are reserved for contributors. Often they are features the core team think would be useful, but don't have time to implement. This is a good place to find fun creative projects!|![](http://via.placeholder.com/50/008672/008672)|
+|[help wanted](https://github.com/google/blockly-samples/labels/help%20wanted)|These issues are reserved for contributors. Often they are features the core team think would be useful, but don't have time to implement. if you want to work on one of these bugs, add a comment on the issue. This is a good place to find fun creative projects!|![](http://via.placeholder.com/50/008672/008672)|
 |[internal](https://github.com/google/blockly-samples/labels/internal)|These issues are reserved for members of the core team. Often they are sensitive or complex bugs that need special discussion. It's best to steer clear of these because the situation around them could change rapidly!|![](http://via.placeholder.com/50/bcc2cc/bcc2cc)|
 |[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22help+wanted%22+-label%3A%22internal%22)|Issues that have neither label can be fixed by contributors *and* members of the core team. If you see an unlabeled issue that seems interesting to you, go ahead and take it!|
 
 ### Type
 
-Different issues require different responses. Some only require editing a few lines of code, while others need lots of design and discussion. These labels tell you what type of issue an issue is, at a glance.
+Different issues require different responses. Some only require editing a few lines of code, while others need lots of design and discussion. These labels tell you what type of action an issue will need.
 
 |Label|Description|Colour|
 |:-|:-|:-|
@@ -67,9 +63,3 @@ As with any collection of things, there are a few odd-balls you should also know
 |:-|:-|:-|
 |[triage](https://github.com/google/blockly-samples/labels/triage)|These issues have yet to be properly labeled by the core team. Issues with this label may already include another simple label like [bug](https://github.com/google/blockly-samples/labels/type%3A%20bug) or [feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request), but it is likely that more labels will be added soon.|![](http://via.placeholder.com/50/3ee8ce/3ee8ce)
 |[duplicate](https://github.com/google/blockly-samples/labels/duplicate)|These issues document a problem, request, or question that is already covered by another issue. This label tells you that you should not reply to this issue, but instead reply to the original issue.|![](http://via.placeholder.com/50/cfd3d7/cfd3d7)
-
-
-## Talk
-This page is meant to explain how issues in this repository are labeled. The plan is to include the label name, a description, and the color. It'll likely look like how [terasology](https://github.com/MovingBlocks/Terasology/wiki/Labelling-Issues-and-Pull-Request) handles this. --Beka
-
-Right now this is pretty focussed on people who want to fix bugs, it may need some edits to appeal to people who want to reproduce them --Beka
