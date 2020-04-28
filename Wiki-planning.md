@@ -35,6 +35,13 @@ For needs review pages, put a "needs review" section in at the top (:interrobang
 We will likely need more process but this is a start.
 
 ## Pages we need
+### Published
+(These pages may still be edited, but are ready for general consumption.)
+
+- [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
+
+### In review/ready for review
+- [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 
 ### Ready to be written
 - How to write a good bug
@@ -55,10 +62,7 @@ We will likely need more process but this is a start.
   - :grey_question: Do you think this should be combined with the styleguide? Or separate? I think both would work well. --Beka
   - :octopus: I think it should be separate, but possibly have a pointer to it in the style guide. It will apply for all three sections (plugins, examples, and codelabs) instead of just plugins. --Rachel
   - :grey_exclamation: Makes sense :D I think that's a good plan, and a good separation of responsibilities. --Beka
-- [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
-  - :grey_exclamation: I'll give this one a shot! --Beka
-  - :grey_exclamation: I've got all the sections for this guy filled in. I'm going to sleep on it and see if there's anything I want to change in the morning though. I'm not sure I nailed the tone. --Beka
-  - :interrobang: Needs review :interrobang: Ok this is ready for a look! I'm not the best speller, so if you find any spelling errors feel free to just fix them (if you want that is). --Beka
+
 
 ### Needs decisions from Blockly team
 - Publishing cadence
@@ -69,18 +73,7 @@ We will likely need more process but this is a start.
 - First-party vs third-party plugins
 - How to write and run tests for plugins
 - Style guide for plugins
+- [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 
 ## Talk
-
-:grey_question: Are we doing sentence case for doc pages? Or are we doing title case? I don't have a preference I'm just wondering what you would prefer.
-
-:octopus: Title case. --Rachel
-
-:grey_exclamation: Coolio. I think title case looks really nice in the sidebar. --Beka
-
-:octopus: I'll preface my comments with an octopus, and delete them as questions get resolved or sections get written.
-
-:grey_exclamation: Sounds like a plan! --Beka
-
-
 
