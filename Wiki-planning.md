@@ -43,12 +43,11 @@ We will likely need more process but this is a start.
   - Can + should borrow liberally from other open source projects
   - :grey_question: I'm not sure if this needs a page or not. My thinking goes: If people are reporting a bug, most likely they're going to go straight to the issue template. So your issue template should include everything they need to know to write a good bug. This could be influenced by my personal experience, I rarely read wiki pages on how to write good bugs haha. --Beka
   - :octopus: I want to include it, and possibly borrow from it or reference it in `CONTRIBUTING.md`. It's a pretty common thing to have, and helps keep the template slimmer. Having it written down especially helps if we're trying to explain why a given bug report is not helpful enough.  Same logic for the good pull requests.  --Rachel
+  - :grey_exclamation: Sounds good! --Beka
 - How to write a good PR
   - Can + should borrow liberally from other open source projects
-  - :grey_question: Similar thoughts to my above comment. I could definitely see the use of a page about things like expectations for tests and documentation though. (which people should do before putting up a PR) --Beka
 - Review process description
   - Can possibly merge with "how to write a good PR"
-  - :grey_exclamation: To be clear I definitely think this section is a good idea! --Beka
 - Compatibility for plugins
   - Should work on all major browsers
   - Use browserslist section in package.json
@@ -57,8 +56,10 @@ We will likely need more process but this is a start.
   - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
   - :grey_question: Do you think this should be combined with the styleguide? Or separate? I think both would work well. --Beka
   - :octopus: I think it should be separate, but possibly have a pointer to it in the style guide. It will apply for all three sections (plugins, examples, and codelabs) instead of just plugins. --Rachel
+  - :grey_exclamation: Makes sense :D I think that's a good plan, and a good separation of responsibilities. --Beka
 - [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - :grey_exclamation: I'll give this one a shot! --Beka
+  - :grey_exclamation: I've got all the sections for this guy filled in. I'm going to sleep on it and see if there's anything I want to change in the morning though. I'm not sure I nailed the tone. --Beka
 
 ### Needs decisions from Blockly team
 - Publishing cadence
@@ -76,5 +77,11 @@ We will likely need more process but this is a start.
 
 :octopus: Title case. --Rachel
 
+:grey_exclamation: Coolio. I think title case looks really nice in the sidebar. --Beka
+
 :octopus: I'll preface my comments with an octopus, and delete them as questions get resolved or sections get written.
+
+:grey_exclamation: Sounds like a plan! --Beka
+
+
 
