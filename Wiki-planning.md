@@ -45,6 +45,8 @@ We will likely need more process but this is a start.
 ### In review/ready for review
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
+- [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
+
 
 ### Ready to be written
 - How to write a good bug
