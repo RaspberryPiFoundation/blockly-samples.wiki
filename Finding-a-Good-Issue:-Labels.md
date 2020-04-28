@@ -5,6 +5,8 @@ This page is meant to explain how issues in this repository are labeled. The pla
 
 Right now this is pretty focussed on people who want to fix bugs, it may need some edits to appeal to people who want to reproduce them --Beka
 
+TODO: Need to connect the category label links to their individual doc pages.
+
 -----
 
 Lables are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
@@ -23,7 +25,7 @@ Some issues are bite-sized and beautiful, while others could take weeks to defea
 
 ### Jurisdiction
 
-Working on a widely-used repo can be a sensative process, and some issues can be more dangerous than others. These labels help you tell which issues are are open for contribution, and which issues to steer clear of.
+Working on a widely-used repo can be a sensative process, and some issues can be more sensative than others. These labels help you tell which issues are are open for contribution, and which issues to steer clear of.
 
 |Label|Description|Colour|
 |:-|:-|:-|
@@ -38,29 +40,37 @@ Different issues require different responses. Some only require editing a few li
 |Label|Description|Colour|
 |:-|:-|:-|
 |[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)|These issues document a problem with the codebase. They often take some debugging to diagnose what's causing the problem, but some can be fixed in a wink. If you like digging deep to learn how the code ticks, these will be great issues for you.|![](http://via.placeholder.com/50/d73a4a/d73a4a)
-|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to be added. These can apply to the repository as a whole, or |![](http://via.placeholder.com/50/f76068/f76068)
-|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)| |![](http://via.placeholder.com/50/f5796e/f5796e)
+|[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to have added. These can apply to the repository as a whole, or to an individual project. If you like fleshing out design ideas and adding new functionality, these could be the perfect issues for you.|![](http://via.placeholder.com/50/f76068/f76068)
+|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)|These issues document a question someone has about the codebase. Generally these questions are redirected to the [developer forum](https://groups.google.com/forum/#!forum/blockly), but if you see one you feel you could help with feel free to jump in and respond.|![](http://via.placeholder.com/50/f5796e/f5796e)
 
 ### Category
 
+This repository contains a few different kinds of projects, with a few different kinds of target audiences. If you are passionate about tutorials, or love working on plugins, these labels can help you find issues you're interested in.
+
 |Label|Description|Colour|
 |:-|:-|:-|
-|[codelab](https://github.com/google/blockly-samples/labels/category%3A%20codelab)| |![](http://via.placeholder.com/50/bafcab/bafcab)
-|[example](https://github.com/google/blockly-samples/labels/category%3A%20example)| |![](http://via.placeholder.com/50/7de097/7de097)
-|[plugin](https://github.com/google/blockly-samples/labels/category%3A%20plugin)| |![](http://via.placeholder.com/50/69ef8b/69ef8b)
+|[codelab](https://github.com/google/blockly-samples/labels/category%3A%20codelab)|These issues relate to Blockly [codelabs](TODO), a suite of interactive tutorials.|![](http://via.placeholder.com/50/bafcab/bafcab)
+|[example](https://github.com/google/blockly-samples/labels/category%3A%20example)|These issues relate to Blockly [examples](TODO), a set self-contained demos showcasing how to include and extend Blockly.|![](http://via.placeholder.com/50/7de097/7de097)
+|[plugin](https://github.com/google/blockly-samples/labels/category%3A%20plugin)|These issues relate to Blockly [plugins](), a collection of extensions that add functionality Blockly.|![](http://via.placeholder.com/50/69ef8b/69ef8b)
 
 ### Project
 
+And if you want to get even more fine-grained there are also tags for individual projects. These are usually created for plugins, which tend to have more issues related to them, but they can also be created for codelabs and examples. If you have a particular project you are interested in, these labels can help you find issues related to that project.
+
+Also note that new projects are added often so this list may go out of date! Check the [full list of labels](https://github.com/google/blockly-samples/labels) if you don't see an entry for the project you are interested in.
+
 |Label|Description|Colour|
 |:-|:-|:-|
-|[dev tools](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20dev-tools)| |![](http://via.placeholder.com/50/a885d1/a885d1)
-|[field date](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20field-date)| |![](http://via.placeholder.com/50/930ed1/930ed1)
-|[field slider](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20field-slider)| |![](http://via.placeholder.com/50/f74fe9/f74fe9)
-|[plugin workspace search](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20plugin-workspace-search)| |![](http://via.placeholder.com/50/f716c2/f716c2)
+|[dev tools](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20dev-tools)|These issues relate to the [dev tools](https://github.com/google/blockly-samples/tree/master/plugins/dev-tools) package, a library of common utilities for Blockly extension development.|![](http://via.placeholder.com/50/a885d1/a885d1)
+|[date field](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20field-date)|These issues relate to the [date field](https://github.com/google/blockly-samples/tree/master/plugins/field-date) package, a date picker field that uses the Google Closure date picker.|![](http://via.placeholder.com/50/930ed1/930ed1)
+|[field slider](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20field-slider)|These issues relate to the [slider field](https://github.com/google/blockly-samples/tree/master/plugins/field-slider) package, a number input field with a slider UI.|![](http://via.placeholder.com/50/f74fe9/f74fe9)
+|[plugin workspace search](https://github.com/google/blockly-samples/labels/%E2%9A%AA%20plugin-workspace-search)|These issues relate to the [workspace search](https://github.com/google/blockly-samples/tree/master/plugins/workspace-search) package, a plugin which adds workspace search support.|![](http://via.placeholder.com/50/f716c2/f716c2)
 
 ### Other
 
+As with any collection of things, there are a few odd-balls you should also know about. These issues may not be as helpful when you're looking for an issue to work on, but they can still be informative.
+
 |Label|Description|Colour|
 |:-|:-|:-|
-|[triage](https://github.com/google/blockly-samples/labels/triage)| |![](http://via.placeholder.com/50/3ee8ce/3ee8ce)
-|[duplicate](https://github.com/google/blockly-samples/labels/duplicate)| |![](http://via.placeholder.com/50/cfd3d7/cfd3d7)
+|[triage](https://github.com/google/blockly-samples/labels/triage)|These issues have yet to be properly labeled by the core team. They may include a simple label like [bug](https://github.com/google/blockly-samples/labels/type%3A%20bug) or [feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request), but it is likely that more labels will be added soon.|![](http://via.placeholder.com/50/3ee8ce/3ee8ce)
+|[duplicate](https://github.com/google/blockly-samples/labels/duplicate)|These issues document a problem, request, or question that is already covered by another issue. This label tells you that you should not reply to this issue, but instead reply to the original issue.|![](http://via.placeholder.com/50/cfd3d7/cfd3d7)
