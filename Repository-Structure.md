@@ -2,7 +2,7 @@
 This repository contains a few different categories of projects. This page is meant to help you understand where the different categories live, and what each project in a category might contain.
 
 ### Codelabs
-Codelabs are interactive tutorials that are written in markdown syntax and published at [blocklycodelabs.dev](https://blocklycodelabs.dev). Codelabs mix natural language, code samples, and screenshots to create a more interesting tutorial experience. The target user is following along and running the code as they read.
+Codelabs are interactive tutorials that are written in markdown syntax and published at [blocklycodelabs.dev](https://blocklycodelabs.dev). Codelabs utilize a mix of natural language, code samples, and screenshots to create a more interesting tutorial experience. The target user is following along and running the code as they read.
 
 ![](images/repository-structure/Codelab.png)
 
@@ -22,8 +22,8 @@ Plugins are self-contained pieces of code that add functionality to Blockly. Plu
 
 ![](images/repository-structure/Plugin.png)
 
-The [plugins directory](https://github.com/google/blockly-samples/tree/master/plugins) has one folder per plugin. Each plugin has a `src` directory, where the code is contained, and a `test` directory, where a demo page lives. The also contain a `README.md` file, which gives developers information about what the plugin does, and how to use it.
+The [plugins directory](https://github.com/google/blockly-samples/tree/master/plugins) has one folder per plugin. Each plugin has a `src` directory, where the code is contained, and a `test` directory, where a demo page lives. They also contain a `README.md` file, which gives developers information about what the plugin does, and how to use it.
 
-### Talk
+## Talk
 
-:grey_exclamation: I added some pictures, how do you feel about them? I'm not sure if they work. --Beka
+:grey_question: I added some pictures, how do you feel about them? I'm not sure if they work. --Beka
