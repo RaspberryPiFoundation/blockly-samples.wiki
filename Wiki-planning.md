@@ -28,9 +28,11 @@ This page is meant to help plan how the wiki will be set up and organized. It is
 
 Draft->needs review->draft->needs review->published
 
-For draft pages, put an "under construction" section in at the top (:warning: :construction: This page is under construction! :construction: :warning:)
+For draft pages, put an "under construction" section in at the top (:warning: :construction: This page is under construction! :construction: :warning:) and use a horizontal rule to separate it from the rest of the page.  You can also add comments there on what needs work.
 
-For needs review pages, put a "needs review" section in at the top (:interrobang: Needs review :interrobang:)
+For needs review pages, put a "needs review" section in at the top (:interrobang: Needs review :interrobang:)and use a horizontal rule to separate it from the rest of the page.  You can also add comments there on what needs review.
+
+For broader discussion, add a horizontal rule and a "Talk" header under the main content of the page.
 
 We will likely need more process but this is a start.
 
@@ -42,6 +44,7 @@ We will likely need more process but this is a start.
 
 ### In review/ready for review
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
+- [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
 
 ### Ready to be written
 - How to write a good bug
@@ -65,7 +68,6 @@ We will likely need more process but this is a start.
 
 
 ### Needs decisions from Blockly team
-- Publishing cadence
 - What is a codelab?
 - Codelab style guide
 - What is an example?
