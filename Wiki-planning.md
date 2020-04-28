@@ -30,7 +30,7 @@ Draft->needs review->draft->needs review->published
 
 For draft pages, put an "under construction" section in at the top (:warning: :construction: This page is under construction! :construction: :warning:)
 
-For needs review pages, put a "needs review" section in at the top (:interrobang: Needs review :interrobang: )
+For needs review pages, put a "needs review" section in at the top (:interrobang: Needs review :interrobang:)
 
 We will likely need more process but this is a start.
 
@@ -58,6 +58,7 @@ We will likely need more process but this is a start.
 - [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - :grey_exclamation: I'll give this one a shot! --Beka
   - :grey_exclamation: I've got all the sections for this guy filled in. I'm going to sleep on it and see if there's anything I want to change in the morning though. I'm not sure I nailed the tone. --Beka
+  - :interrobang: Needs review :interrobang: Ok this is ready for a look! I'm not the best speller, so if you find any spelling errors feel free to just fix them (if you want that is). --Beka
 
 ### Needs decisions from Blockly team
 - Publishing cadence
@@ -69,7 +70,7 @@ We will likely need more process but this is a start.
 - How to write and run tests for plugins
 - Style guide for plugins
 
-### Talk
+## Talk
 
 :grey_question: Are we doing sentence case for doc pages? Or are we doing title case? I don't have a preference I'm just wondering what you would prefer.
 
