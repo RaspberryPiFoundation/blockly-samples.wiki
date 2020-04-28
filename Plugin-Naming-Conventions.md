@@ -1,5 +1,15 @@
 :construction: :warning: Under construction :warning: :construction: 
 
+
+:octopus: Needs cleanup: standardizing all descriptions into the same format.
+
+:octopus: Needs addition: links for examples
+
+:octopus: Needs addition: links to searches on npm for each category
+
+***
+
+
 Fields: @blockly/field-*
 - blockly-field-
 - This naming convention is used for publishing a custom Blockly field. A field plugin publishes a single Blockly field.
@@ -28,11 +38,3 @@ Generic Plugin: @blockly/plugin-
 - This is the most general plugin type. Use this naming convention if your plugin doesn’t meet the requirements of any other plugin type.  
 - Example: @blockly/plugin-workspace-search, @blockly/plugin-modal
 
-
-***
-## Talk
-:octopus: Needs cleanup: standardizing all descriptions into the same format.
-
-:octopus: Needs addition: links for examples
-
-:octopus: Needs addition: links to searches on npm for each category
