@@ -1,7 +1,5 @@
 :warning: :construction: This page is under construction! :construction: :warning:
 
-:grey_exclamation: TODO: This needs to be edited so that it applies to codelabs and examples better. I think it's too focused on plugins atm --Beka
-
 ---
 
 All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be adressed!
