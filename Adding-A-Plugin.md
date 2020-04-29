@@ -6,6 +6,18 @@
 
 ***
 
+Plugins are extremely powerful.  They can:
+- add new field types (e.g. @blockly/field-slider, @blockly/field-date)
+- add or override block definitions (e.g. @blockly/blocks-plus-minus)
+- define themes
+- add UI widgets to workspaces
+- create renderers
+and much more!
+
+Great plugins:
+- Have obvious use cases. For instance, [toolbox search](https://github.com/google/blockly-samples/issues/242) has been a community request for years, and would be eagerly adopted.
+-  [TODO: expand]
+
 Plugins go through four stages: suggestion, discussion, implementation, and publishing:
 
 ### Suggestion
