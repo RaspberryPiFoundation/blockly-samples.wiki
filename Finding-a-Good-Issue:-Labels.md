@@ -1,3 +1,9 @@
+:interrobang: Needs review :interrobang:
+
+:grey_exclamation: I think the new information is correct, but if it's not feel free to change it or leave a note :D
+
+---
+
 Labels are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
 
 For this repository, adding new labels to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
