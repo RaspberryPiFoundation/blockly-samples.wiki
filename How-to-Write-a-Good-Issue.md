@@ -21,14 +21,14 @@ If you do find a matching issue, feel free to give it a thumbs up :+1: or add a 
 A bug is only fixable if it is reproducible, so before you submit an issue, make sure you have a solid way of getting your bug to occur.
 
 You should end up with a numbered list of steps that tell a developer how to reproduce the bug. For example:
-1. Load X plugin.
-2. Drag out Y block.
-3. Click Z toggle.
+1. Open X codelab.
+2. Go to Y page.
+3. Run Z example code.
 4. Observe the bad behavior.
 
 #### Check the Cause
 
-Just because you're using Blockly plugins, it doesn't mean a bug is caused by those plugins. You may have stumbled upon a bug in Blockly itself! So before you submit an issue, try to see if you can reproduce the bug in the playground. If you can, go ahead and submit your issue in the Blockly Core repo.
+If you think your bug is related to plugins, be sure to check the cause before submiting your issue. Just because you're using Blockly plugins, it doesn't mean a bug is caused by those plugins. You may have stumbled upon a bug in Blockly itself! Try to reproduce your bug in the playground. If you can, go ahead and submit your issue in the Blockly Core repo.
 
 #### Gather Evidence
 
@@ -39,7 +39,7 @@ Generally, the more information your bug has: the better. Here are a few things 
 
 #### Write your Issue!
 
-You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the issue template, even the ones that aren't detailed here. As you do, try your best to be consice! People want to help you fix your bug, but if they have to read your memoir to find the issue, that can be harder.
+You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the issue template, even the ones that aren't detailed here. As you do, try your best to be concise! People want to help you fix your bug, but if they have to read your memoir to find the issue, that can be harder.
 
 Thank you for your interest in reporting a bug, and happy issue writing!
 
