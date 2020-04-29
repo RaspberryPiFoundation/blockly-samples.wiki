@@ -1,6 +1,12 @@
-:warning: :construction: This page is under construction! :construction: :warning:
+:interrobang: Needs review :interrobang:
 
-TODO: Add links to example & codelab guidelines.
+TODO: Add links to example & codelab guidelines once they exist.
+
+#### Note for Reviewers
+:grey_exclamation: I feel like I might have gone a bit overboard. Do you feel like this page is too long?
+
+:grey_exclamation: Also I'm thinking about changing the title to "Writing a Good Issue". Thoughts?
+
 
 ---
 
