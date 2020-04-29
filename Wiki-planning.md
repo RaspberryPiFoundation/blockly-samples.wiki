@@ -40,7 +40,6 @@ We will likely need more process but this is a start.
 ### Published
 (These pages may still be edited, but are ready for general consumption.)
 
-- [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
 
 ### In review/ready for review
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
@@ -50,7 +49,9 @@ We will likely need more process but this is a start.
 ### In progress
 - Adding a Plugin
 
-### Ready to be written
+### Ready to be written/Needs work
+- [Overview of issue labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
+  - Needs addition of status: discussion and status: implementation
 - How to write a good bug
   - Can + should borrow liberally from other open source projects
   - :grey_question: I'm not sure if this needs a page or not. My thinking goes: If people are reporting a bug, most likely they're going to go straight to the issue template. So your issue template should include everything they need to know to write a good bug. This could be influenced by my personal experience, I rarely read wiki pages on how to write good bugs haha. --Beka
