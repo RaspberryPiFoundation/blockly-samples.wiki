@@ -15,10 +15,9 @@ We will likely need more process but this is a start.
 ## Page Status
 ### Published
 (These pages may still be edited, but are ready for general consumption.)
+- [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
 
 ### In review/ready for review
-- [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
-  - :grey_exclamation: This looks awesome! I think it's ready to move to published :D
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
 - [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
 - [Finding a Good Issue: Labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
