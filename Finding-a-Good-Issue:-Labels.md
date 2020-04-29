@@ -22,6 +22,16 @@ Working on a widely-used repo can be a sensitive process, and some issues can be
 |[internal](https://github.com/google/blockly-samples/labels/internal)|These issues are reserved for members of the core team. Often they are sensitive or complex bugs that need special discussion. It's best to steer clear of these because the situation around them could change rapidly!|![](http://via.placeholder.com/50/bcc2cc/bcc2cc)|
 |[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22help+wanted%22+-label%3A%22internal%22)|Issues that have neither label can be fixed by contributors *and* members of the core team. If you see an unlabeled issue that seems interesting to you, go ahead and take it!|
 
+### Status
+
+Certain issues (particularly feature requests) go through a few different stages before they can be considered "closed". These labels tell you what stage an issue is currently in, so you can know what needs to be done.
+
+|Label|Description|Colour|
+|:-|:-|:-|
+|discussion|These issues need more discussion before they can move to the "implementation" phase. If you have any thoughts related to this issue, feel free to leave a comment! We're always looking for more input.|![](http://via.placeholder.com/50/edb35c/edb35c)
+|implementation|These issues have had enough discussion that they are clearly defined, but they need to be implemented before they can move to the "closed" phase. If you're interested in working on the issue, just leave a comment saying so, then go ahead and dive in!|![](http://via.placeholder.com/50/e8ce3e/e8ce3e)
+|neither|Issues that have neither label could be in either state (Ooo what a mystery). If you have an opinion about how the issue should be implemented, go ahead and leave a comment! Alternatively if you're interested in *working* on the issue, it is best to leave a comment asking if it is ready to be implemented.| 
+
 ### Type
 
 Different issues require different responses. Some only require editing a few lines of code, while others need lots of design and discussion. These labels tell you what type of action an issue will need.
