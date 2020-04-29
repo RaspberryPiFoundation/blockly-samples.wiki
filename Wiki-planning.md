@@ -17,16 +17,18 @@ We will likely need more process but this is a start.
 (These pages may still be edited, but are ready for general consumption.)
 
 ### In review/ready for review
-- [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
+  - :grey_exclamation: This looks awesome! I think it's ready to move to published :D
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
 - [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
 
 ### In progress
-- Adding a Plugin
+- [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
+- [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 - [Finding a Good Issue: Labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - Needs addition of status: discussion and status: implementation
   - :grey_exclamation: Gotcha!
+- Adding a Plugin
 
 ### Ready to be written/Needs work
 - How to write a good PR
@@ -48,7 +50,6 @@ We will likely need more process but this is a start.
 - First-party vs third-party plugins
 - How to write and run tests for plugins
 - Style guide for plugins
-- [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 
 ## Research
 
