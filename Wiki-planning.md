@@ -47,6 +47,8 @@ We will likely need more process but this is a start.
 - [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
 
+### In progress
+- Adding a Plugin
 
 ### Ready to be written
 - How to write a good bug
