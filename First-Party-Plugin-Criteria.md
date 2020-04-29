@@ -37,4 +37,18 @@ Needs work:
 
    I don't have any specific organization recommendations, these are just some of my thoughts. And they could definitely be overkill given we're just trying to create an MVW (minimum viable wiki) haha. What do you think?
 
-:octopus: To me, the page on [adding a plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) is for the advertisement and welcome, while this is a short list to easily refer back to. I'll rework that page and ping you for a review on it when it's ready.
+* :octopus: To me, the page on [adding a plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) is for the advertisement and welcome, while this is a short list to easily refer back to. I'll rework that page and ping you for a review on it when it's ready.
+
+* :grey_exclamation: Ok that makes sense. I see how the [adding a plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) page is a better landing spot because if people think "I want to add a plugin to blockly!" that's probably where they'll head first. But I still wonder about what would be the best content for this page to include, in the interest of keeping the wiki DRY.
+
+   If I'm trying to imagine a good path for the reader to take through this wiki, my first instinct is something like:
+
+   [Add a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) -> [Writing a Feature Request](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#star2-feature-request) -> Plugin Criteria (here)
+   
+   In my mind the "Writing a Feature Request" page would cover feature requests in the abstract, meaning it can be used for plugins as well as codelabs and examples.
+
+   Then the "Plugin Criteria" page would cover both criteria for the idea and criteria for the plugin code.
+
+   I think that configuration works pretty well because both of the sub-pages are useful in other places. In a way I kinda of think of different pages like functions -- like we're trying to optimize for "doc reuse" (is that weird? lol)
+
+   So how do you feel about that path? Do you feel like reorganizing these pages to keep them a bit DRYer would be worth it? Or is it something to save for "maybe laterz"?
