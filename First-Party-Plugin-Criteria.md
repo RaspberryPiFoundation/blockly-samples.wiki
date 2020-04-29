@@ -1,6 +1,8 @@
 :interrobang: Needs Review :interrobang: 
 
-First party plugins are plugins that are published by the Blockly team under the `@blockly` scope on npm. They must meet these requirements:
+First party plugins are plugins that are published by the Blockly team under the `@blockly` scope on npm, while third party plugins are published and maintained independently.
+
+They must meet these requirements:
 - Works on all major platforms, unless granted an exemption by the Blockly team.
   - Chrome, Firefox, Safari, Edge
 - Has an author who is willing to handle bugs for the first year.
@@ -34,3 +36,5 @@ Needs work:
    My thinking is that this page is targeting someone who has an idea for a plugin. So I want them to be able to tell if their idea fits the expectations of this repo, and if they have the dedication to make something of high enough quality, as quickly as possible.
 
    I don't have any specific organization recommendations, these are just some of my thoughts. And they could definitely be overkill given we're just trying to create an MVW (minimum viable wiki) haha. What do you think?
+
+:octopus: To me, the page on [adding a plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) is for the advertisement and welcome, while this is a short list to easily refer back to. I'll rework that page and ping you for a review on it when it's ready.
