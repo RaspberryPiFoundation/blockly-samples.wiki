@@ -1,5 +1,6 @@
 :warning: :construction: This page is under construction! :construction: :warning:
 
+TODO: Add links to example & codelab guidelines.
 ---
 
 All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be adressed!
@@ -10,7 +11,7 @@ So you think you've discovered a bug, that's awesome! We love hearing bug report
 
 #### Search for Duplicates
 
-If you've stumbled upon a bug, it's likely that someone else has found it as well. Before putting the effort into writing an issue, do a search to see if someone else has reported it.
+If you've stumbled upon a bug, it's likely that someone else has found it as well. Before putting the effort into writing an issue, [do a search](https://github.com/google/blockly-samples/issues?q=is%3Aissue+mySearchHere) to see if someone else has reported it.
 
 If you do find a matching issue, feel free to give it a thumbs up :+1: or add a comment detailing how this bug is affecting you. If developers see that a bug has a high impact, it's more likely to get fixed.
 
@@ -26,7 +27,7 @@ You should end up with a numbered list of steps that tell a developer how to rep
 
 #### Check the Cause
 
-If you think your bug is related to plugins, be sure to check the cause before submiting your issue. Just because you're using Blockly plugins, it doesn't mean a bug is caused by those plugins. You may have stumbled upon a bug in Blockly itself! Try to reproduce your bug in the playground. If you can, go ahead and submit your issue in the Blockly Core repo.
+If you think your bug is related to plugins, be sure to check the cause before submiting your issue. Just because you're using Blockly plugins, it doesn't mean your bug is caused by those plugins. You may have stumbled upon a bug in Blockly itself! Try to reproduce your bug in the [playground](https://blockly-demo.appspot.com/static/tests/playground.html). If you can, go ahead and [submit your issue](https://github.com/google/blockly/issues/new/choose) in the Blockly Core repo.
 
 #### Gather Evidence
 
@@ -37,9 +38,48 @@ Generally, the more information your bug has: the better. Here are a few things 
 
 #### Write your Issue!
 
-You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the issue template, even the ones that aren't detailed here. As you do, try your best to be concise! People want to help you fix your bug, but if they have to read your memoir to find the issue, that can be harder.
+You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the [issue template](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+bug%2C+triage&template=bug_report.md), even the ones that aren't detailed here. As you do, try your best to be concise! People want to help you fix your bug, but if they have to read your memoir to find the issue, that can be harder.
 
 Thank you for your interest in reporting a bug, and happy issue writing!
 
 ### :star2: Feature Request
 
+Do you have an idea for a plugin, example, or codelab? Maybe there's already one you like, and you've come up with a way to improve it. If so then you've come to the right place! Below are some steps to help you create a great feature request that gets a response.
+
+
+#### Search for Duplicates
+
+If you've had an idea for an improvement, someone else might have had the same idea as well. Before taking the time to build out a feature request, [do a search](https://github.com/google/blockly-samples/issues?q=is%3Aissue+mySearchHere) to see if anyone else has asked for something similar.
+
+If you do find an issue you think matches, please give it a thumbs up :+1: or add a comment talking about how this feature would help your project. If developers see that a feature request is highly desirable, it's more likely to get worked on.
+
+#### Check the Requirements
+
+We would *love* to allow every single idea to enter this repository! But sadly we're only human, so we have some guidelines in place about what kinds of requests we will pursue.
+
+Here are the guidelines for each of the different categories of projects:
+* [Plugin guidelines](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
+* **Example guidelines**
+* **Codelab guidelines**
+
+But these aren't hard and fast rules. They're just meant to give you an idea of what we're looking for before you put time into building your feature request.
+
+If you're unsure whether something fits, try posting it on our [developer forums](https://groups.google.com/forum/#!forum/blockly). And remember, even if your idea doesn't get accepted, we would still love for you to build it as a third party plugin or tutorial!
+
+#### Gather your Thoughts
+
+Your idea doesn't need to be 100% fleshed out with tinsel and diagrams before you go ahead and submit, but you should have a solid idea of what you're looking for. These are some good questions to ponder before you start to write:
+
+* Why do I want this feature?
+* Does this feature solve a problem?
+* Who is the intended audience for this feature?
+* Why does this feature serve them?
+* What are some alternative options that could achieve the same thing?
+
+Once you have those things figured out, you'll be most of the way to a good feature request!
+
+#### Write your Issue!
+
+You should now be ready to write your wonderful feature request. Make sure to fill out all the sections of the issue template, even the ones we didn't discuss here. As you do, remember to be concise! Your idea may be the perfect thing for this repo, but that can be easy to miss if there are a lot of details to dig through.
+
+Thank you for your interest in submitting a feature request, and happy issue writing!
