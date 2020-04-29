@@ -1,6 +1,7 @@
 :warning: :construction: This page is under construction! :construction: :warning:
 
 TODO: Add links to example & codelab guidelines.
+
 ---
 
 All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be adressed!
@@ -38,7 +39,7 @@ Generally, the more information your bug has: the better. Here are a few things 
 
 #### Write your Issue!
 
-You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the [issue template](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+bug%2C+triage&template=bug_report.md), even the ones that aren't detailed here. As you do, try your best to be concise! People want to help you fix your bug, but if they have to read your memoir to find the issue, that can be harder.
+You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the [issue template](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+bug%2C+triage&template=bug_report.md), even the ones that aren't detailed here. As you do, try your best to be **concise**! People want to help you fix your bug, but if they have to read your memoir to find the issue, that can be harder.
 
 Thank you for your interest in reporting a bug, and happy issue writing!
 
@@ -80,6 +81,6 @@ Once you have those things figured out, you'll be most of the way to a good feat
 
 #### Write your Issue!
 
-You should now be ready to write your wonderful feature request. Make sure to fill out all the sections of the issue template, even the ones we didn't discuss here. As you do, remember to be concise! Your idea may be the perfect thing for this repo, but that can be easy to miss if there are a lot of details to dig through.
+You should now be ready to write your wonderful feature request. Make sure to fill out all the sections of the [issue template](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+feature+request%2C+triage&template=feature_request.md), even the ones we didn't discuss here. As you do, remember to be **concise**! Your idea may be the perfect thing for this repo, but that can be easy to miss if there are a lot of details to dig through.
 
 Thank you for your interest in submitting a feature request, and happy issue writing!
