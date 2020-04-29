@@ -26,11 +26,11 @@ We will likely need more process but this is a start.
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
-- Adding a Plugin
+- [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
+- How to write a good PR
+  - :grey_exclamation: I'll take this one. Gonna go review https://www.youtube.com/watch?v=nsNEUM4kk_s first though :P
 
 ### Ready to be written/Needs work
-- How to write a good PR
-  - Can + should borrow liberally from other open source projects
 - Review process description
   - Can possibly merge with "how to write a good PR"
 - Compatibility for plugins
