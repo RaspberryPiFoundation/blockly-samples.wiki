@@ -34,9 +34,9 @@ Certain issues (particularly feature requests) go through a few different stages
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|discussion|These issues need more discussion before they can move to the "implementation" phase. If you have any thoughts related to this issue, feel free to leave a comment! We're always looking for more input.|![](http://via.placeholder.com/50/edb35c/edb35c)
-|implementation|These issues have had enough discussion that they are clearly defined, but they need to be implemented before they can move to the "closed" phase. If you're interested in working on the issue, just leave a comment saying so, then go ahead and dive in!|![](http://via.placeholder.com/50/e8ce3e/e8ce3e)
-|neither|Issues that have neither label could be in either state (Ooo what a mystery). If you have an opinion about how the issue should be implemented, go ahead and leave a comment! Alternatively if you're interested in *working* on the issue, it is best to leave a comment asking if it is ready to be implemented.| 
+|[discussion](https://github.com/google/blockly-samples/labels/status%3A%20discussion)|These issues need more discussion before they can move to the "implementation" phase. If you have any thoughts related to this issue, feel free to leave a comment! We're always looking for more input.|![](http://via.placeholder.com/50/edb35c/edb35c)
+|[implementation](https://github.com/google/blockly-samples/labels/status%3A%20implementation)|These issues have had enough discussion that they are clearly defined, but they need to be implemented before they can move to the "closed" phase. If you're interested in working on the issue, just leave a comment saying so, then go ahead and dive in!|![](http://via.placeholder.com/50/e8ce3e/e8ce3e)
+|[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22status%3A+discussion%22+-label%3A%22status%3A+implementation%22+)|Issues that have neither label could be in either state (Ooo what a mystery). If you have an opinion about how the issue should be implemented, go ahead and leave a comment! Alternatively if you're interested in *working* on the issue, it is best to leave a comment asking if it is ready to be implemented.| 
 
 ### Type
 
