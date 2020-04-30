@@ -54,3 +54,5 @@ Needs work:
    So how do you feel about that path? Do you feel like reorganizing these pages to keep them a bit DRYer would be worth it? Or is it something to save for "maybe laterz"?
 
 - :octopus: I moved this content to the Adding a plugin page, and structured the introduction of that according to your suggestions above. If that structure works, I'll delete this page and always link to the header over there instead.
+
+- :grey_exclamation: I think that structure absolutely works! I vote we ~kill~ gently lay this page to rest ( :stuck_out_tongue:  ) and stick with that one.
