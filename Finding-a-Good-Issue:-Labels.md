@@ -1,9 +1,3 @@
-:interrobang: Needs review :interrobang:
-
-:grey_exclamation: I think the new information is correct, but if it's not feel free to change it or leave a note :D
-
----
-
 Labels are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
 
 For this repository, adding new labels to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
@@ -16,7 +10,7 @@ Some issues are bite-sized and beautiful, while others could take weeks to defea
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[good first issue](https://github.com/google/blockly-samples/labels/good%20first%20issue)|These issues are great for people who are new to the repository. They should take less than half a day's work and require limited familiarity with the code base.|![](http://via.placeholder.com/50/7057ff/7057ff)|
+|[good first issue](https://github.com/google/blockly-samples/labels/good%20first%20issue)|These issues are great for people who are new to the repository. They should take less than half a day's work and require limited familiarity with the code base. You can start work on these issues immediately, without approval from the team.|![](http://via.placeholder.com/50/7057ff/7057ff)|
 
 ### Jurisdiction
 
@@ -24,7 +18,7 @@ Working on a widely-used repo can be a sensitive process, and some issues can be
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[help wanted](https://github.com/google/blockly-samples/labels/help%20wanted)|These issues are reserved for contributors. Often they are features the core team think would be useful, but don't have time to implement. if you want to work on one of these bugs, add a comment on the issue. This is a good place to find fun creative projects!|![](http://via.placeholder.com/50/008672/008672)|
+|[help wanted](https://github.com/google/blockly-samples/labels/help%20wanted)|These issues are reserved for contributors. Often they are features the core team think would be useful, but don't have time to implement. They may need either discussion or implementation, so check the status label to see what work is needed. This is a good place to find fun creative projects!|![](http://via.placeholder.com/50/008672/008672)|
 |[internal](https://github.com/google/blockly-samples/labels/internal)|These issues are reserved for members of the core team. Often they are sensitive or complex bugs that need special discussion. It's best to steer clear of these because the situation around them could change rapidly!|![](http://via.placeholder.com/50/bcc2cc/bcc2cc)|
 |[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22help+wanted%22+-label%3A%22internal%22)|Issues that have neither label can be fixed by contributors *and* members of the core team. If you see an unlabeled issue that seems interesting to you, go ahead and take it!|
 
@@ -34,9 +28,9 @@ Certain issues (particularly feature requests) go through a few different stages
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[discussion](https://github.com/google/blockly-samples/labels/status%3A%20discussion)|These issues need more discussion before they can move to the "implementation" phase. If you have any thoughts related to this issue, feel free to leave a comment! We're always looking for more input.|![](http://via.placeholder.com/50/edb35c/edb35c)
-|[implementation](https://github.com/google/blockly-samples/labels/status%3A%20implementation)|These issues have had enough discussion that they are clearly defined, but they need to be implemented before they can move to the "closed" phase. If you're interested in working on the issue, just leave a comment saying so, then go ahead and dive in!|![](http://via.placeholder.com/50/e8ce3e/e8ce3e)
-|[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22status%3A+discussion%22+-label%3A%22status%3A+implementation%22+)|Issues that have neither label could be in either state (Ooo what a mystery). If you have an opinion about how the issue should be implemented, go ahead and leave a comment! Alternatively if you're interested in *working* on the issue, it is best to leave a comment asking if it is ready to be implemented.| 
+|[discussion](https://github.com/google/blockly-samples/labels/status%3A%20discussion)|These issues are in the [discussion phase](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin#discussion), which means there are still questions that need to be answered before implementation. If you have any thoughts related to this issue, feel free to leave a comment! We're always looking for more input.|![](http://via.placeholder.com/50/edb35c/edb35c)
+|[implementation](https://github.com/google/blockly-samples/labels/status%3A%20implementation)|These issues have had enough discussion that they are clearly defined, and have moved into the [implementation phase](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin#implementation). They are either waiting for implementation, or already being implemented. If you're interested in working on one of these, read through the whole issue and then leave a comment saying which part you want to work on, then go ahead and dive in!|![](http://via.placeholder.com/50/e8ce3e/e8ce3e)
+|[neither](https://github.com/google/blockly-samples/issues?q=is%3Aissue+is%3Aopen+-label%3A%22status%3A+discussion%22+-label%3A%22status%3A+implementation%22+)|Issues that have neither label could be in either state. If you have an opinion about how the issue should be implemented, go ahead and leave a comment! Alternatively if you're interested in *working* on the issue, it is best to leave a comment asking if it is ready to be implemented.| 
 
 ### Type
 
@@ -44,7 +38,7 @@ Different issues require different responses. Some only require editing a few li
 
 |Label|Description|Colour|
 |:-|:-|:-|
-|[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)|These issues document a problem with the codebase. They often take some debugging to diagnose what's causing the problem, but some can be fixed in a wink. If you like digging deep to learn how the code ticks, these will be great issues for you.|![](http://via.placeholder.com/50/d73a4a/d73a4a)
+|[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)|These issues document a problem with the codebase. They often take some debugging to diagnose what's causing the problem, but some can be fixed in a wink. If you like digging deep to learn how the code ticks, these will be great issues for you. You can help either by fixing the bug or by digging to understand the issue and writing a clear explanation of the root cause.|![](http://via.placeholder.com/50/d73a4a/d73a4a)
 |[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to have added. This can apply to the repository as a whole, or to an individual project. If you like fleshing out design ideas and adding new functionality, these could be the perfect issues for you.|![](http://via.placeholder.com/50/f76068/f76068)
 |[question](https://github.com/google/blockly-samples/labels/type%3A%20question)|These issues document a question someone has about the codebase. Generally these questions are redirected to the [developer forum](https://groups.google.com/forum/#!forum/blockly), but if you see a question you feel you could help with feel free to jump in and respond.|![](http://via.placeholder.com/50/f5796e/f5796e)
 
