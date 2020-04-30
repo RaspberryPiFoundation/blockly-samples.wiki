@@ -3,28 +3,37 @@
 TODO: Add links to example & codelab guidelines once they exist.
 
 #### Note for Reviewers
-:grey_exclamation: I feel like I might have gone a bit overboard. Do you feel like this page is too long?
+* :grey_exclamation: I feel like I might have gone a bit overboard. Do you feel like this page is too long?
+   * :octopus: The section on searching for duplicates is essentially duplicated. I would move it up to the top, and say that it doesn't matter if you're writing a question, bug report, or feature request.
+      * :grey_exclamation: Done!
 
-:octopus: The section on searching for duplicates is essentially duplicated. I would move it up to the top, and say that it doesn't matter if you're writing a question, bug report, or feature request.
+* :grey_exclamation: Also I'm thinking about changing the title to "Writing a Good Issue". Thoughts?
+   * :octopus: I like the current title better.
+      * :grey_exclamation: Coolio!
 
-:grey_exclamation: Also I'm thinking about changing the title to "Writing a Good Issue". Thoughts?
+* :octopus: I would move "gather evidence" above "solidify your reproduction" and add it to the numbered list of steps.
+   * :grey_exclamation: Oh man I totally missed that! Moved & linked.
 
-:octopus: I like the current title better.
+* :octopus: I removed the section about memoirs that followed the instruction to be concise :slightly_smiling_face: 
+   * :grey_exclamation: Hehe sounds good.
 
-:octopus: I would move "gather evidence" above "solidify your reproduction" and add it to the numbered list of steps.
-
-:octopus: I removed the section about memoirs that followed the instruction to be concise :slightly_smiling_face: 
-
-:octopus: Add a link to the page on adding a plugin somewhere, and say that it details the process that happens when you make a feature request for a **new** plugin.
+* :octopus: Add a link to the page on adding a plugin somewhere, and say that it details the process that happens when you make a feature request for a **new** plugin.
+   * :grey_exclamation: Done! Feel free to reword it though.
 
 ---
 
 All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be adressed!
 
 #### Contents
-* [Questions]()
+* [Questions](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#question-question)
 * [Bug Reports](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#bug-bug-report)
 * [Feature Requests](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#star2-feature-request)
+
+## :two_hearts: Check for Duplicates
+
+Before you go about writing *any* type of issue, it is always good to see if a matching one already exists. If one does, this saves you the effort of having to write it up yourself! So before you get started writing, [do a search](https://github.com/google/blockly-samples/issues?q=is%3Aissue+mySearchHere) for any duplicates.
+
+If you find a matching issue, give it a thumbs up :+1: or add a comment detailing your thoughts. This is especially important for bug reports and feature requests. If developers see that an issue is getting a lot of attention, it is more likely to get worked on!
 
 ## :question: Question
 
@@ -34,16 +43,18 @@ We love hearing your questions! But GitHub issues aren't a very good medium for 
 
 So you think you've discovered a bug? Great! We love hearing bug reports because we want this project to be as stable as possible. Here are some steps you can follow to help your bug get fixed.
 
-1. [Search for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#search-for-duplicates)
+1. [Check for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-for-duplicates)
+2. [Gather Evidence](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#gather-evidence)
 2. [Solidify your Reproduction](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#solidify-your-reproduction)
 3. [Check the Cause](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-the-cause)
 4. [Write your Issue!](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#write-your-issue)
 
-### Search for Duplicates
+### Gather Evidence
 
-If you've run into a bug, it's likely that someone else has found it as well. Before putting the effort into writing an issue, [do a search](https://github.com/google/blockly-samples/issues?q=is%3Aissue+mySearchHere) to see if someone else has reported it.
-
-If you find a matching issue, give it a thumbs up :+1: or add a comment detailing how this bug is affecting you. If developers see that a bug has a high impact, it's more likely to get fixed.
+Generally, the more information your bug has, the better. Here are a few things you might want to provide:
+* **Screenshots or Gifs** can be really helpful if a bug causes a visual problem.
+* **Sample Code** is useful if a bug only affects certain kinds of blocks, or configurations of workspaces.
+* **A Hosted Site** is great if you're having trouble reproducing your bug outside your specific environment.
 
 ### Solidify your Reproduction
 
@@ -59,13 +70,6 @@ You should end up with a numbered list of steps that tell a developer how to rep
 
 If you think your bug is related to plugins, be sure to check the cause before submitting your issue. Just because you're using Blockly plugins, it doesn't mean your bug is caused by those plugins. You may have stumbled upon a bug in Blockly itself! Try to reproduce your bug in the [playground](https://blockly-demo.appspot.com/static/tests/playground.html). If you can, go ahead and [submit your issue](https://github.com/google/blockly/issues/new/choose) in the Blockly Core repo.
 
-### Gather Evidence
-
-Generally, the more information your bug has, the better. Here are a few things you might want to provide:
-* **Screenshots or Gifs** can be really helpful if a bug causes a visual problem.
-* **Sample Code** is useful if a bug only affects certain kinds of blocks, or configurations of workspaces.
-* **A Hosted Site** is great if you're having trouble reproducing your bug outside your specific environment.
-
 ### Write your Issue!
 
 You should now be prepared to write your glorious bug report. Be sure to fill out all the sections of the [issue template](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+bug%2C+triage&template=bug_report.md), even the ones that aren't detailed here. As you do, try your best to be **concise**!
@@ -76,16 +80,10 @@ Thank you for your interest in reporting a bug, and happy issue writing!
 
 Do you have an idea for a plugin, example, or codelab? Maybe there's already one you like, and you've come up with a way to improve it. If so then you've come to the right place! Here are steps to help you create a great feature request that gets a response.
 
-1. [Search for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#search-for-duplicates-1)
+1. [Check for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-for-duplicates)
 2. [Check the Requirements](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-the-requirements)
 3. [Gather your Thoughts](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#gather-your-thoughts)
 4. [Write your Issue!](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#write-your-issue-1)
-
-### Search for Duplicates
-
-If you've had an idea for an improvement, someone else might have had the same idea as well. Before taking the time to flesh out a feature request, [do a search](https://github.com/google/blockly-samples/issues?q=is%3Aissue+mySearchHere) to see if anyone else has asked for something similar.
-
-If you do find an issue you think matches, please give it a thumbs up :+1: or add a comment talking about how this feature would help your project. If developers see that a feature request is highly desirable, it's more likely to get worked on.
 
 ### Check the Requirements
 
@@ -117,3 +115,7 @@ Once you have those things figured out, you'll be most of the way to a good feat
 You should now be ready to write your wonderful feature request. Make sure to fill out all the sections of the [issue template](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+feature+request%2C+triage&template=feature_request.md), even the ones we didn't discuss here. As you do, remember to be **concise**!
 
 Thank you for your interest in submitting a feature request, and happy issue writing!
+
+#### What's Next?
+
+If you just submited a request for a **new plugin** you can see the [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) page for information about what happens next, and the process your feature request will go through.
