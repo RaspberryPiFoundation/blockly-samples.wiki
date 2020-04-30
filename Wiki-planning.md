@@ -21,11 +21,11 @@ We will likely need more process but this is a start.
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
 - [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
 - [Finding a Good Issue: Labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
+- [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
 
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
-- [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
 - How to write a good PR
   - :grey_exclamation: I'll take this one. Gonna go review https://www.youtube.com/watch?v=nsNEUM4kk_s first though :P
 
@@ -45,6 +45,7 @@ We will likely need more process but this is a start.
 - What is an example?
 - Example style guide
 - First-party vs third-party plugins
+  - Discussed in "adding a plugin"
 - How to write and run tests for plugins
 - Style guide for plugins
 
