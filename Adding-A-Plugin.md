@@ -1,9 +1,4 @@
-:construction: :warning: This page is under construction :warning: :construction: 
-
-:octopus: Needs work: Clearer description of the expected results of the discussion phase. Checklists? New issue? Etc.
-
-:octopus: Needs work: Note that for multiple implementors, the Blockly team may open a feature branch.
-
+:interrobang: Needs Review :interrobang: 
 
 ***
 # Introduction
@@ -78,7 +73,7 @@ When discussion is complete a Blockly team member adds the [status: implementati
 
 If a plugin's issue has the [status: implementation](https://github.com/google/blockly-samples/labels/status%3A%20implementation) label, it is either ready for implementation or actively being implemented. To avoid duplicating efforts, anyone interested should comment on the issue and ask if it's still open for contributions.
 
-Implementation may be done by multiple contributors in parallel. You may implement a plugin collaboratively on your own fork, or through pull requests against this repository. 
+Implementation may be done by multiple contributors in parallel. You may implement a plugin collaboratively on your own fork, or through pull requests against this repository. If you want to collaborate on a plugin in this repository, ask the Blockly team to create a feature branch for you.
 
 Plugins are not published while they are under initial construction.
 
