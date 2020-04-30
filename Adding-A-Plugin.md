@@ -4,23 +4,36 @@
 
 :octopus: Needs work: Note that for multiple implementors, the Blockly team may open a feature branch.
 
+
 ***
+# Introduction
 
-Plugins are extremely powerful.  They can:
-- add new field types (e.g. @blockly/field-slider, @blockly/field-date)
-- add or override block definitions (e.g. @blockly/blocks-plus-minus)
-- define themes
-- add UI widgets to workspaces
-- create renderers
-and much more!
+A plugin is a self-contained pieces of code that adds functionality to Blockly. Plugins can add fields, define themes, create renderers, and much more. The target user is a developer who finds and uses the plugin through npm. Plugins defined in this repository are first-party plugins, which means that they are supported by the Blockly team and published under the `@blockly` scope on npm. Third party plugins are maintained and published independently.
 
-Great plugins:
-- Have obvious use cases. For instance, [toolbox search](https://github.com/google/blockly-samples/issues/242) has been a community request for years, and would be eagerly adopted.
--  [TODO: expand]
+### What makes a good plugin?
+Great first party plugins have obvious use cases, are general-purpose, are stable, and are easy to use. Third party plugins may be more complex, more experimental, or more targeted.
+
+For instance, a field for setting motor speed could be used in many robotics projects. On the other hand, a field for editing your a specific object defined by your database schema is better as a third party plugin.
+
+### First party criteria
+First party plugins **must** meet these requirements:
+- Works on all major platforms, unless granted an exemption by the Blockly team.
+  - Chrome, Firefox, Safari, Edge
+- Has an author who is willing to handle bugs for the first year.
+- Does not monkeypatch Blockly.
+- Has a clearly defined and documented API.
+- Does not call private or package functions from Blockly core, unless granted an exemption by the Blockly team.
+  - Overriding package functions on a subclass that you define is allowed.
+- Has tests.
+
+If you think your idea would be a good fit for a plugin, you can follow the rest of this guide to suggest, design, implement, and publish it. And if your plugin isn't a good fit for first party, it may still be a great third party plugin!
+
+
+# The process
 
 Plugins go through four stages: suggestion, discussion, implementation, and publishing:
 
-### Suggestion
+## Suggestion
 
 A plugin starts as a **suggestion**. You can suggest a plugin by creating a new issue with the [Feature Request](https://github.com/google/blockly-samples/issues/new?assignees=&labels=type%3A+feature+request%2C+triage&template=feature_request.md) template. To write a good suggestion:
 - Describe the desired functionality.
@@ -34,8 +47,7 @@ Before making a suggestion, [search](https://github.com/google/blockly-samples/i
 
 The Blockly team reviews suggestions as they comes in and either closes the issue or adds the [status: discussion](https://github.com/google/blockly-samples/labels/status%3A%20implementation) label.
 
-
-### Discussion
+## Discussion
 
 Next, a plugin will go into the **discussion** phase. This phase includes:
 - Clarification of the desired functionality.
@@ -44,13 +56,18 @@ Next, a plugin will go into the **discussion** phase. This phase includes:
 - Planning for tests.
 - Discussion of API changes in core Blockly.
 - Breaking large plugins into implementation steps.
-- Plugin naming, based on naming conventions that we will publish Real Soon Now.
+- Plugin naming, based on our [naming conventions](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions).
+- Confirming all first party criteria will be met. 
 
-The goal is that at the end of the discussion phase all major design decisions have been made and there is a clear list of implementation steps. During discussion we may decide that a plugin should be a third-party plugin, and not be published under the `@blockly` scope. In that case we will close the issue.
+This discussion generally happens on the GitHub issue. The smaller the scope of the plugin, the faster the discussion phase can be. Larger plugins may attract community attention and strong opinions about the Right Solution. If this happens on your issue, congratulations! You have found something that people care about.
+
+The goal is that at the end of the discussion phase, all major design decisions have been made and there is a clear list of implementation steps. Both should be documented in comments on the issue.
+ 
+During discussion we may decide that a plugin should be a third-party plugin, and not be published under the `@blockly` scope. In that case we will explain why and close the issue.
 
 When discussion is complete a Blockly team member adds the [status: implementation](https://github.com/google/blockly-samples/labels/status%3A%20implementation) label to the issue.
 
-### Implementation
+## Implementation
 
 **Implementation** steps include:
 - Running `npx @blockly/create-package` to set up the plugin and its directory from a template.
@@ -59,9 +76,13 @@ When discussion is complete a Blockly team member adds the [status: implementati
 - Testing the plugin, using mocha.
 - Documenting the plugin, including the `README`.
 
-Implementation may be done by multiple contributors in parallel. Anyone interested should comment on the issue and ask if it's still open for contributions. You may implement a plugin collaboratively on your own fork, or through pull requests against this repository. Plugins are not published while they are under initial construction.
+If a plugin's issue has the [status: implementation](https://github.com/google/blockly-samples/labels/status%3A%20implementation) label, it is either ready for implementation or actively being implemented. To avoid duplicating efforts, anyone interested should comment on the issue and ask if it's still open for contributions.
 
-### Publishing
+Implementation may be done by multiple contributors in parallel. You may implement a plugin collaboratively on your own fork, or through pull requests against this repository. 
+
+Plugins are not published while they are under initial construction.
+
+## Publishing
 
 Finally, [**publishing**](https://github.com/google/blockly-samples/wiki/Plugin-Publishing). This is done by Blockly team members when implementation is complete.
 
