@@ -3,7 +3,7 @@
 ***
 # Introduction
 
-A plugin is a self-contained pieces of code that adds functionality to Blockly. Plugins can add fields, define themes, create renderers, and much more. The target user is a developer who finds and uses the plugin through npm. Plugins defined in this repository are first-party plugins, which means that they are supported by the Blockly team and published under the `@blockly` scope on npm. Third party plugins are maintained and published independently.
+A plugin is a self-contained piece of code that adds functionality to Blockly. Plugins can add fields, define themes, create renderers, and much more. The target user is a developer who finds and uses the plugin through npm. Plugins defined in this repository are first-party plugins, which means that they are supported by the Blockly team and published under the `@blockly` scope on npm. Third party plugins are maintained and published independently.
 
 ### What makes a good plugin?
 Great first party plugins have obvious use cases, are general-purpose, are stable, and are easy to use. Third party plugins may be more complex, more experimental, or more targeted.
