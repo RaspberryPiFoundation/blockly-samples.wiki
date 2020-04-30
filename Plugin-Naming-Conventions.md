@@ -32,7 +32,7 @@ Loading a field plugin registers a new field type that can be used in all Blockl
 
 A theme plugin publishes a single Blockly theme.
 
-Loading a theme plugin registers a new theme that can then be used in all Blockly workspaces on the page.
+Loading a theme plugin defines a new theme that can then be used in all Blockly workspaces on the page.
 
 :arrow_right: Documentation on [themes](https://developers.google.com/blockly/guides/configure/web/themes).
 
