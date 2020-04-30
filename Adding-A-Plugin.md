@@ -1,5 +1,20 @@
 :interrobang: Needs Review :interrobang: 
 
+* :grey_exclamation: Oh my gosh this page is beautiful! I especially like the discussion section, all of those questions I had got filled in :D
+
+* :grey_exclamation: I think the "first party criteria" section is really nicely layed out, but I also think it might start to show its age once we get more pages. For example, once we get the "Guidelines on Blockly APIs" page done it might be nice to move:
+   > Does not call private or package functions from Blockly core, unless granted an exemption by the Blockly team. Overriding package functions on a subclass that you define is allowed.
+
+   to something like:
+   ```
+   Follows the [guidelines on Blockly APIs](linkidy-link)
+   ```
+   I know you're probably already planning on this, but I've gotta have something to include in my review!
+
+* :grey_exclamation: I thought it would be cool to have links to all of the sub-sections in the "Process" section, so I went ahead and added them. :slightly_smiling_face: If you don't think they work that's totally cool.
+
+* :grey_question: How would you feel about having the suggestion section link to the "How to Write a Good Issue" page"? I'm wondering if adding a preface w/ plugin-specific info and then duplicating [the checklist](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#star2-feature-request) would work. & maybe improve doc reuse. Thoughts?
+
 ***
 # Introduction
 
@@ -26,7 +41,7 @@ If you think your idea would be a good fit for a plugin, you can follow the rest
 
 # The process
 
-Plugins go through four stages: suggestion, discussion, implementation, and publishing:
+Plugins go through four stages: [suggestion](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin#suggestion), [discussion](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin#discussion), [implementation](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin#implementation), and [publishing](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin#publishing).
 
 ## Suggestion
 
