@@ -1,40 +1,88 @@
 :construction: :warning: Under construction :warning: :construction: 
 
-
-:octopus: Needs cleanup: standardizing all descriptions into the same format.
-
 :octopus: Needs addition: links for examples
 
 :octopus: Needs addition: links to searches on npm for each category
 
 ***
+## Overview
+
+Consistent plugin names are helpful for organizing and searching plugins, and for finding published plugins on npm.
+
+This page lists our standard plugin naming conventions. If your plugin doesn't fit in any of the categories, use the generic plugin naming format at the end of the page.
+
+Add the suggested tags in your `package.json` to make it easier to find your plugin on npm.
+
+## Plugin types
+
+### Field
+
+A field plugin publishes a single custom field.
+
+Loading a field plugin registers a new field type that can be used in all Blockly workspaces on the page.
+
+:arrow_right: Documentation on [creating custom fields](https://developers.google.com/blockly/guides/create-custom-blocks/fields/customizing-fields/overview).
+
+|First Party| Third Party|Example|Suggested tags|
+|:-|:-|:-|:-|
+|`@blockly/field-*`|`blockly-field-*`|`@blockly/field-slider`|`blockly-plugin`,`field`|
 
 
-Fields: @blockly/field-*
-- blockly-field-
-- This naming convention is used for publishing a custom Blockly field. A field plugin publishes a single Blockly field.
-- Example: @blockly/field-slider
-- Loading a field plugin registers a new field type that can be used in all Blockly workspaces on the page.
+### Theme
 
-Themes: @blockly/theme-*
-- blockly-theme-
-- This naming convention is used for Blockly themes, which are a type of plugin. A theme plugin publishes a single Blockly theme. 
-- Example: @blockly/theme-dark
-- Loading a theme plugin registers a new theme that can be used in all Blockly workspaces on the page.
+A theme plugin publishes a single Blockly theme.
 
-Blocks: @blockly/block(s)-*
-- blockly-blocks-
-- This naming convention is used for publishing a set of Blockly blocks. A block plugin publishes a number of - Blocks to be added to someone’s toolbox.
-- Example: @blockly/blocks-stocks
-- Loading a block plugin defines those blocks for all Blockly workspaces on the page.
+Loading a theme plugin registers a new theme that can then be used in all Blockly workspaces on the page.
 
-Block Extensions.
-- @blockly/block-extension-*??
+:arrow_right: Documentation on [themes](https://developers.google.com/blockly/guides/configure/web/themes).
 
-Workspace: @blockly/workspace-*
-- Example: @blockly/workspace-search
+|First Party| Third Party|Example|Suggested tags|
+|:-|:-|:-|:-|
+|`@blockly/theme-*`|`blockly-theme-*`|`@blockly/theme-dark`|`blockly-plugin`,`theme`|
 
-Generic Plugin: @blockly/plugin-
-- This is the most general plugin type. Use this naming convention if your plugin doesn’t meet the requirements of any other plugin type.  
-- Example: @blockly/plugin-workspace-search, @blockly/plugin-modal
+
+### Block
+
+A block plugin publishes one or more block definitions.
+
+Loading a block plugin defines those blocks for all Blockly workspaces on the page.
+
+:arrow_right: Documentation on [creating custom blocks](https://developers.google.com/blockly/guides/create-custom-blocks/define-blocks).
+
+|First Party| Third Party|Example|Suggested tags|
+|:-|:-|:-|:-|
+|`@blockly/block(s)-*`|`blockly-block(s)-*`|`@blockly/blocks-plus-minus`|`blockly-plugin`,`block`, `blocks`|
+
+
+### Block Extension
+
+A block extension plugin publishes one or more block extensions, which can be used to programmatically share behaviour between blocks.
+
+Loading a block extension plugin registers the extensions for use on all Blockly workspaces on the page. 
+
+:arrow_right: Documentation on [extensions](https://developers.google.com/blockly/guides/create-custom-blocks/extensions#extensions).
+
+|First Party| Third Party|Example|Suggested tags|
+|:-|:-|:-|:-|
+|`@blockly/extension-*`|`blockly-extension-*`|None yet|`blockly-plugin`,`block-extension`|
+
+
+### Workspace
+
+A workspace plugin adds behaviour to a single workspace.
+
+Loading a workspace plugin does nothing until it is initialized on a Blockly workspace.
+
+|First Party| Third Party|Example|Suggested tags|
+|:-|:-|:-|:-|
+|`@blockly/workspace-*`|`blockly-workspace-*`|None yet|`blockly-plugin`,`workspace`|
+
+
+### Generic plugin
+
+This is the most general plugin type. Use this naming convention if your plugin doesn't meet the requirements of any other plugin type.
+
+|First Party| Third Party|Example|Suggested tags|
+|:-|:-|:-|:-|
+|`@blockly/plugin-*`|`blockly-plugin-*`|`@blockly/plugin-modal`|`blockly-plugin`|
 
