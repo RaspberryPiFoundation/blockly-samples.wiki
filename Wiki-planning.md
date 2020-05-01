@@ -27,6 +27,7 @@ We will likely need more process but this is a start.
   - :grey_exclamation: reviewed
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
   - :grey_exclamation: Reviewed - All changes look great!
+  - :kangaroo: reviewed
 
 ### In review/ready for review
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
