@@ -1,20 +1,3 @@
-:interrobang: Needs Review :interrobang: 
-
-
-* :grey_exclamation: I think the "first party criteria" section is really nicely layed out, but I also think it might start to show its age once we get more pages. For example, once we get the "Guidelines on Blockly APIs" page done it might be nice to move:
-   > Does not call private or package functions from Blockly core, unless granted an exemption by the Blockly team. Overriding package functions on a subclass that you define is allowed.
-
-   to something like:
-   ```
-   Follows the [guidelines on Blockly APIs](linkidy-link)
-   ```
-   I know you're probably already planning on this, but I've gotta have something to include in my review!
-  - :octopus: Agree.
-
-* :grey_question: How would you feel about having the suggestion section link to the "How to Write a Good Issue" page"? I'm wondering if adding a preface w/ plugin-specific info and then duplicating [the checklist](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#star2-feature-request) would work. & maybe improve doc reuse. Thoughts?
-  - :octopus: This checklist is more specific than the one in "How to write a good issue", but I removed the section on searching for duplicates and put a pointer to that page, and made the list of questions only the plugin-specific ones.
-
-***
 # Introduction
 
 A plugin is a self-contained piece of code that adds functionality to Blockly. Plugins can add fields, define themes, create renderers, and much more. The target user is a developer who finds and uses the plugin through npm. Plugins defined in this repository are first-party plugins, which means that they are supported by the Blockly team and published under the `@blockly` scope on npm. Third party plugins are maintained and published independently.
