@@ -22,6 +22,7 @@ We will likely need more process but this is a start.
   - :kangaroo: reviewed
 - [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
   - :octopus: reviewed
+  - :kangaroo: reviewed
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
   - :grey_exclamation: reviewed
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
