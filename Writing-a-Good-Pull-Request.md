@@ -4,6 +4,8 @@ TODO: Add links to styleguides & blockly api guidelines
 
 :kangaroo: RE: style guide section, I think its hard to set a style guide for example code as different ecosystems have different patterns, Codelabs too, it's markdown, little style guidance there. For plugins, definitely worth mentioning that we abide by the Google JavaScript style guide: https://google.github.io/styleguide/jsguide.html
 
+:octopus: In the page on writing a codelab I wrote a short section on writing style, said code should follow the google style guide, and added a link to [Technical Writing One](https://developers.google.com/tech-writing/one) so that we don't have to rewrite everything they've said about good technical writing.
+
 ---
 
 Pull requests are like life blood of a repository, they keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
