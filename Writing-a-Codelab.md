@@ -1,17 +1,3 @@
-:interrobang: Needs Review :interrobang: 
-
-* :grey_question: Do you have any guidelines for content? For example: no tutorials involving hacks/monkey patching, no tutorials involving third party plugins, etc. If there are I think the "What makes a great codelab?" section would be a good spot to put them.
-  - :octopus: Not yet, but I'll keep that in mind as a place to put them.
-
-* :grey_question: I feel like a total teacher when I say this, so I kinda don't even want to mention it lol. But could you change Writing style > "Avoid walls of text or walls of code." from negative emphasis to positive emphasis? All of your other tips are so positive and motivational, this is the only one that doesn't match.
-  - :octopus: Done, and I added a few other things there.
-
-* :grey_exclamation: Overall, I really like this page! I think focusing on giving people tips was the right approach. It really makes me want to write a codelab! haha
-  - :octopus: I think some of your blog posts could turn into codelabs fairly easily.
-
-***
-
-
 ## Introduction
 
 A codelab is an interactive tutorial written in markdown syntax. We publish our codelabs at [blocklycodelabs.dev](https://www.blocklycodelabs.dev). Codelabs use a mix of natural language, code samples, and screenshots to create a more interesting tutorial experience. The target user of a codelab is following along and running the code as they read.
