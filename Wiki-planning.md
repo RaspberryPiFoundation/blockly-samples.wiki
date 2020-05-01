@@ -22,9 +22,9 @@ We will likely need more process but this is a start.
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
 - [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
   - :octopus: Reviewed, added comments (4/30, 11:51)
-  - :grey_exclamation: Fixed, ready for review! (4/30, 4:46)
+  - :grey_exclamation: Fixed, ready for review! (4/30, 16:46)
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
-  - :grey_exclamation: Reviewed (spoiler - love it), added comments (4/30, 4:46)
+  - :grey_exclamation: Reviewed (spoiler - love it), added comments (4/30, 16:46)
 
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
