@@ -1,4 +1,4 @@
-:warning: :construction: This page is under construction! :construction: :warning:
+:interrobang: Needs review :interrobang:
 
 TODO: Add links to styleguides & blockly api guidelines
 
@@ -61,7 +61,7 @@ If you are writing a plugin you should also read through the [Guidelines on Usin
 
 ### Test your Change
 
-Before you put up a PR you should always test your changes are working, so that you don't have to go back and fix things later. Here are some ideas for testing the different categories of projects:
+Before you put up a PR you should always test that your changes are working, so that you don't have to go back and fix things later. Here are some ideas for testing the different categories of projects:
 
 * For **plugins** you should write **automated mocha tests** covering your changes.
 * For **examples** you should **manually test** all of your demonstrated functionality.
@@ -81,3 +81,5 @@ Your summary should include things like:
 * Any other information you think reviewers need.
 
 If you follow the PR template when your create your request you should be good to go! Just remember to be as **concise** and **complete** as possible.
+
+Happy Coding!
