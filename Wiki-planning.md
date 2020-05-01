@@ -39,6 +39,7 @@ We will likely need more process but this is a start.
      - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
 - [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process)
   - :octopus: Reviewed and tweaked--please take a look (5/1, 14:24)
+     - :grey_exclamation: Love the changes. Please see more changes :D (5/1, 14:56)
 
 ### In progress
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
