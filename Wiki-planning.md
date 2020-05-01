@@ -25,12 +25,11 @@ We will likely need more process but this is a start.
   - :grey_exclamation: Fixed, ready for review! (4/30, 16:46)
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
   - :grey_exclamation: Reviewed (spoiler - love it), added comments (4/30, 16:46)
+- [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
 
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
-- How to write a good PR
-  - :grey_exclamation: I'll take this one. Gonna go review https://www.youtube.com/watch?v=nsNEUM4kk_s first though :P
 
 ### Ready to be written/Needs work
 - Review process description
