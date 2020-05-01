@@ -43,7 +43,7 @@ We love hearing your questions! But GitHub issues aren't a very good medium for 
 
 So you think you've discovered a bug? Great! We love hearing bug reports because we want this project to be as stable as possible. Here are some steps you can follow to help your bug get fixed.
 
-1. [Check for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-for-duplicates)
+1. [Check for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#two_hearts-check-for-duplicates)
 2. [Gather Evidence](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#gather-evidence)
 2. [Solidify your Reproduction](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#solidify-your-reproduction)
 3. [Check the Cause](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-the-cause)
@@ -80,7 +80,7 @@ Thank you for your interest in reporting a bug, and happy issue writing!
 
 Do you have an idea for a plugin, example, or codelab? Maybe there's already one you like, and you've come up with a way to improve it. If so then you've come to the right place! Here are steps to help you create a great feature request that gets a response.
 
-1. [Check for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-for-duplicates)
+1. [Check for Duplicates](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#two_hearts-check-for-duplicates)
 2. [Check the Requirements](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#check-the-requirements)
 3. [Gather your Thoughts](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#gather-your-thoughts)
 4. [Write your Issue!](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#write-your-issue-1)
