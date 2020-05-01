@@ -34,7 +34,6 @@ We will likely need more process but this is a start.
 - [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process)
 
 ### In progress
-- [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 
 ### Ready to be written/Needs work
