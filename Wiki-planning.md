@@ -30,11 +30,11 @@ We will likely need more process but this is a start.
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
 - [Writing a Codelab](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab)
    - :grey_exclamation: Reviewed, added comments (5/1, 13:04) I think the direction you took it was a good decision!
+- [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process)
 
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
-- [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-PR-Review-Process)
 
 ### Ready to be written/Needs work
 - Compatibility for plugins
