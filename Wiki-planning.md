@@ -19,6 +19,7 @@ We will likely need more process but this is a start.
   - :grey_exclamation: reviewed
 - [Finding a Good Issue: Labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - :octopus: reviewed
+  - :kangaroo: reviewed
 - [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
   - :octopus: reviewed
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
