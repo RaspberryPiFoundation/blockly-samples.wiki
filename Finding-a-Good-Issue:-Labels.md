@@ -1,6 +1,6 @@
 Labels are a cool feature of GitHub that allow you to filter issues and pull requests. They help you find something fun to work on that fits with your level of experience.
 
-For this repository, adding new labels to issues is handled exclusively by the core team, to make sure that things don't end up in the wrong spot.
+For this repository, adding new labels to issues is handled exclusively by the core Blockly team, to make sure that things don't end up in the wrong spot.
 
 :arrow_right: For more information about using labels see [Filtering issues and pull requests](https://help.github.com/en/github/managing-your-work-on-github/filtering-issues-and-pull-requests-by-labels).
 
