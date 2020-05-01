@@ -33,6 +33,7 @@ We will likely need more process but this is a start.
 
 ### In review/ready for review
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
+  - :kangaroo: Reviewed, added comment RE style guide
 - [Writing a Codelab](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab)
    - :grey_exclamation: Reviewed, added comments (5/1, 13:04) I think the direction you took it was a good decision!
   - :octopus: Revised + responded to comments (5/1, 13:38)
