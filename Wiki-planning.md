@@ -38,7 +38,7 @@ We will likely need more process but this is a start.
    - :grey_exclamation: Reviewed, added comments (5/1, 13:04) I think the direction you took it was a good decision!
   - :octopus: Revised + responded to comments (5/1, 13:38)
 - [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process)
-  - :octopus: Currently reviewing (5/1, 14:04)
+  - :octopus: Reviewed and tweaked--please take a look (5/1, 14:24)
 
 ### In progress
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
