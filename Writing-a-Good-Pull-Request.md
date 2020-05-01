@@ -2,6 +2,8 @@
 
 TODO: Add links to styleguides & blockly api guidelines
 
+:kangaroo: RE: style guide section, I think its hard to set a style guide for example code as different ecosystems have different patterns, Codelabs too, it's markdown, little style guidance there. For plugins, definitely worth mentioning that we abide by the Google JavaScript style guide: https://google.github.io/styleguide/jsguide.html
+
 ---
 
 Pull requests are like life blood of a repository, they keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
@@ -69,7 +71,7 @@ Before you put up a PR you should always test that your changes are working, so 
 
 ### Communicate
 
-This is the last and argueably the most important part of creating a PR! Writing up the summary.
+This is the last and arguably the most important part of creating a PR! Writing up the summary.
 
 This is your chance to show the team how well you've followed the above steps, and how excited you are about getting your change in. Writing a great PR summary also helps other developers review your changes, making it more likely that it will get accepted faster!
 
