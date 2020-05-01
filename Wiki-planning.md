@@ -26,6 +26,7 @@ We will likely need more process but this is a start.
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
   - :grey_exclamation: Reviewed (spoiler - love it), added comments (4/30, 16:46)
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
+- [Writing a Codelab](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab)
 
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
