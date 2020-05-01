@@ -1,26 +1,4 @@
-:interrobang: Needs review :interrobang:
-
-TODO: Add links to example & codelab guidelines once they exist.
-
-#### Note for Reviewers
-* :grey_exclamation: I feel like I might have gone a bit overboard. Do you feel like this page is too long?
-   * :octopus: The section on searching for duplicates is essentially duplicated. I would move it up to the top, and say that it doesn't matter if you're writing a question, bug report, or feature request.
-      * :grey_exclamation: Done!
-
-* :grey_exclamation: Also I'm thinking about changing the title to "Writing a Good Issue". Thoughts?
-   * :octopus: I like the current title better.
-      * :grey_exclamation: Coolio!
-
-* :octopus: I would move "gather evidence" above "solidify your reproduction" and add it to the numbered list of steps.
-   * :grey_exclamation: Oh man I totally missed that! Moved & linked.
-
-* :octopus: I removed the section about memoirs that followed the instruction to be concise :slightly_smiling_face: 
-   * :grey_exclamation: Hehe sounds good.
-
-* :octopus: Add a link to the page on adding a plugin somewhere, and say that it details the process that happens when you make a feature request for a **new** plugin.
-   * :grey_exclamation: Done! Feel free to reword it though.
-
----
+<!--- TODO: Add links to example & codelab guidelines once they exist. -->
 
 All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be adressed!
 
