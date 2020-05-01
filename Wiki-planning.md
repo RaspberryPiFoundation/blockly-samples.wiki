@@ -39,10 +39,9 @@ We will likely need more process but this is a start.
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
   - :kangaroo: Reviewed, added comment RE style guide
      - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
-
+- [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 
 ### In progress
-- [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 
 ### Ready to be written/Needs work
 - Compatibility for plugins
@@ -51,10 +50,16 @@ We will likely need more process but this is a start.
 - Guidelines on using Blockly APIs
   - Don't use private or package functions
   - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
+- Welcome page
+  - It's currently very empty.
+- Updates to contributing.md
+  - Not in the wiki, but should point more toward the wiki instead of having separate content.
 
 ### Needs decisions from Blockly team
 - What is a codelab?
+  - Included in 'writing a codelab'
 - Codelab style guide
+  - Included in 'writing a codelab'
 - What is an example?
 - Example style guide
 - First-party vs third-party plugins
