@@ -4,7 +4,7 @@ TODO: Add links to styleguides & blockly api guidelines
 
 * :kangaroo: RE: style guide section, I think its hard to set a style guide for example code as different ecosystems have different patterns, Codelabs too, it's markdown, little style guidance there. For plugins, definitely worth mentioning that we abide by the Google JavaScript style guide: https://google.github.io/styleguide/jsguide.html
 
-    * :grey_exclamation: That's a good point, especially about the examples. It would be really hard to come up with something that is broadly applicable.
+   * :grey_exclamation: That's a good point, especially about the examples. It would be really hard to come up with something that is broadly applicable.
 
      For the codelabs I was thinking about linking to the [Writing Tips](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab#writing-tips) section. While it's not exactly a style guide I think it's still a good idea for people to read through it. Does that sound like it would work?
 
