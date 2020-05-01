@@ -16,13 +16,14 @@ We will likely need more process but this is a start.
 ### Published
 (These pages may still be edited, but are ready for general consumption.)
 - [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
+  - :grey_exclamation: reviewed
 - [Finding a Good Issue: Labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
+  - :octopus: reviewed
+- [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
+  - :octopus: reviewed
 
 ### In review/ready for review
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
-- [How to Write a Good Issue](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue)
-  - :octopus: Reviewed, added comments (4/30, 11:51)
-  - :grey_exclamation: Fixed, ready for review! (4/30, 16:46)
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
   - :grey_exclamation: Reviewed (spoiler - love it), added comments (4/30, 16:46)
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
