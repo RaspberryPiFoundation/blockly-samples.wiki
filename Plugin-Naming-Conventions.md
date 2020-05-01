@@ -1,8 +1,4 @@
-:construction: :warning: Under construction :warning: :construction: 
-
-:octopus: Needs addition: links for examples
-
-:octopus: Needs addition: links to searches on npm for each category
+:interrobang: Needs review :interrobang: 
 
 ***
 ## Overview
@@ -25,7 +21,7 @@ Loading a field plugin registers a new field type that can be used in all Blockl
 
 |First Party| Third Party|Example|Suggested tags|
 |:-|:-|:-|:-|
-|`@blockly/field-*`|`blockly-field-*`|`@blockly/field-slider`|`blockly-plugin`,`field`|
+|`@blockly/field-*`|`blockly-field-*`|[`@blockly/field-slider`](https://www.npmjs.com/package/@blockly/field-slider)|`blockly-plugin`,`field`|
 
 
 ### Theme
@@ -38,7 +34,7 @@ Loading a theme plugin defines a new theme that can then be used in all Blockly 
 
 |First Party| Third Party|Example|Suggested tags|
 |:-|:-|:-|:-|
-|`@blockly/theme-*`|`blockly-theme-*`|`@blockly/theme-dark`|`blockly-plugin`,`theme`|
+|`@blockly/theme-*`|`blockly-theme-*`|[`@blockly/theme-modern`](https://www.npmjs.com/package/@blockly/theme-modern)|`blockly-plugin`,`theme`|
 
 
 ### Block
@@ -84,5 +80,5 @@ This is the most general plugin type. Use this naming convention if your plugin 
 
 |First Party| Third Party|Example|Suggested tags|
 |:-|:-|:-|:-|
-|`@blockly/plugin-*`|`blockly-plugin-*`|`@blockly/plugin-modal`|`blockly-plugin`|
+|`@blockly/plugin-*`|`blockly-plugin-*`|[`@blockly/plugin-modal`](https://www.npmjs.com/package/@blockly/plugin-modal)|`blockly-plugin`|
 
