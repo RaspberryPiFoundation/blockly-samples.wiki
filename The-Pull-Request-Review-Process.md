@@ -1,12 +1,3 @@
-:interrobang: Needs review :interrobang:
-
-* :octopus: I'm applying your advice about positive vs negative statements, and I updated the introduction to give it a more positive emphasis.
-   * :grey_exclamation: Haha I love the quote "**Catch bugs**, because bugs happen." made me chuckle :P
-
-* :octopus: Needs more emoji :slightly_smiling_face: 
-   * :grey_exclamation: Ok I tried hehe! It's hard to get the balance right so that it doesn't look cluttered though :/ I also tried giving everything a bit more breathing room, but idk if that helped or hurt.
-
----
 
 You've already conquered one massive hurtle by [writing your PR](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request). Now it goes through the next step: the review process.
 
@@ -30,7 +21,7 @@ The PR review process goes through a few stages:
 2. [Feedback](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#feedback)
 3. [Discussion](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#discussion)
 4. [Revision](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#revision)
-5. [Repeat](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#repeat) :repeat: 
+5. [Repeat](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#repeat)
 6. [Merge!](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#merge)
 
 ## :ballot_box_with_check: Assignment
@@ -71,7 +62,9 @@ Note: discussion and revision may happen at the same time.
 
 ## :repeat: Repeat
 
-After the revision phase your reviewer has another chance to give [feedback](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#feedback), and the process starts from the beginning. Often a second review is simple and focuses on nits such as punctuation and code style. But sometimes a second review can be quite big. Your first reviewer may even ask someone else to take a look, to get a fresh perspective.
+After the revision phase your reviewer has another chance to give [feedback](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process#feedback), and the process starts from the beginning. 
+
+Often a second review is simple and focuses on nits such as punctuation and code style. But sometimes a second review can be quite big. Your first reviewer may even ask someone else to take a look, to get a fresh perspective.
 
 The review process repeats from here until you both feel happy with the state of your change.
 
