@@ -71,7 +71,7 @@ While you can have more than ten steps, if you're hitting twenty you should cons
 - Use a conversational writing style.
 - Use headings to make the organization clear.
 - Use bulleted lists to break up walls of texts.
-- State "what" before "how".
+- State _what_ before _how_.
   - For instance: "Click x to save" instead of "To save, click x".
 - Use images and gifs!
 
