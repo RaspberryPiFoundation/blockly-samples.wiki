@@ -28,15 +28,15 @@ We will likely need more process but this is a start.
   - :grey_exclamation: reviewed
   - :kangaroo: reviewed
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
-  - :grey_exclamation: Reviewed - All changes look great!
+  - :grey_exclamation: reviewed
   - :kangaroo: reviewed
+- [Writing a Codelab](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab)
+   - :grey_exclamation: reviewed
 
 ### In review/ready for review
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
   - :kangaroo: Reviewed, added comment RE style guide
-- [Writing a Codelab](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab)
-   - :grey_exclamation: Reviewed, added comments (5/1, 13:04) I think the direction you took it was a good decision!
-  - :octopus: Revised + responded to comments (5/1, 13:38)
+     - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
 - [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-Pull-Request-Review-Process)
   - :octopus: Reviewed and tweaked--please take a look (5/1, 14:24)
 
