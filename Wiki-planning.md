@@ -30,10 +30,9 @@ We will likely need more process but this is a start.
 ### In progress
 - [First Party Plugin Criteria](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
+- [The PR Review Process](https://github.com/google/blockly-samples/wiki/The-PR-Review-Process)
 
 ### Ready to be written/Needs work
-- Review process description
-  - Can possibly merge with "how to write a good PR"
 - Compatibility for plugins
   - Should work on all major browsers
   - Use browserslist section in package.json
