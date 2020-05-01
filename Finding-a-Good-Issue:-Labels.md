@@ -14,7 +14,7 @@ Some issues are bite-sized and beautiful, while others could take weeks to defea
 
 ### Jurisdiction
 
-Working on a widely-used repo can be a sensitive process, and some issues can be more sensitive than others. These labels help you tell which issues are are open for contribution, and which issues to steer clear of.
+Working on a widely-used repo can be a sensitive process, and some issues can be more sensitive than others. These labels help you tell which issues are open for contribution, and which issues to steer clear of.
 
 |Label|Description|Colour|
 |:-|:-|:-|
@@ -40,7 +40,7 @@ Different issues require different responses. Some only require editing a few li
 |:-|:-|:-|
 |[bug](https://github.com/google/blockly-samples/labels/type%3A%20bug)|These issues document a problem with the codebase. They often take some debugging to diagnose what's causing the problem, but some can be fixed in a wink. If you like digging deep to learn how the code ticks, these will be great issues for you. You can help either by fixing the bug or by digging to understand the issue and writing a clear explanation of the root cause.|![](http://via.placeholder.com/50/d73a4a/d73a4a)
 |[feature request](https://github.com/google/blockly-samples/labels/type%3A%20feature%20request)|These issues document a feature that someone would like to have added. This can apply to the repository as a whole, or to an individual project. If you like fleshing out design ideas and adding new functionality, these could be the perfect issues for you.|![](http://via.placeholder.com/50/f76068/f76068)
-|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)|These issues document a question someone has about the codebase. Generally these questions are redirected to the [developer forum](https://groups.google.com/forum/#!forum/blockly), but if you see a question you feel you could help with feel free to jump in and respond.|![](http://via.placeholder.com/50/f5796e/f5796e)
+|[question](https://github.com/google/blockly-samples/labels/type%3A%20question)|These issues document a question someone has about the codebase. Generally these questions are redirected to the [developer forum](https://groups.google.com/forum/#!forum/blockly), but if you see a question you feel you could help with, feel free to jump in and respond.|![](http://via.placeholder.com/50/f5796e/f5796e)
 
 ### Category
 
