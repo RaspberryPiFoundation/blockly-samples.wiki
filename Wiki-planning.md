@@ -17,6 +17,7 @@ We will likely need more process but this is a start.
 (These pages may still be edited, but are ready for general consumption.)
 - [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
   - :grey_exclamation: reviewed
+  - :kangaroo: reviewed
 - [Finding a Good Issue: Labels](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels)
   - :octopus: reviewed
   - :kangaroo: reviewed
@@ -25,6 +26,7 @@ We will likely need more process but this is a start.
   - :kangaroo: reviewed
 - [Repository Structure](https://github.com/google/blockly-samples/wiki/Repository-Structure)
   - :grey_exclamation: reviewed
+  - :kangaroo: reviewed
 - [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin)
   - :grey_exclamation: Reviewed - All changes look great!
   - :kangaroo: reviewed
