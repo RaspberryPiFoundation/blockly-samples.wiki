@@ -1,16 +1,18 @@
 :warning: :construction: This page is under construction! :construction: :warning:
 
+TODO: Add links to styleguides & blockly api guidelines
+
 ---
 
-Pull requests are like life blood of a repository, they keep everything healthy and moving. Consequently, if the flow of PRs gets stopped up that can be bad. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
+Pull requests are like life blood of a repository, they keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
 
 What follows are a few steps you can take to make sure you create the best PR possible.
-1. Communicate
-2. Get Set Up
-3. Keep it Small
-4. Keep it Clean
-5. Test your Change
-6. Communicate (pt2)
+1. [Communicate](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#communicate)
+2. [Get Set Up](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#get-set-up)
+3. [Keep it Small](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#keep-it-small)
+4. [Keep it Clean](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#keep-it-clean)
+5. [Test your Change](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#test-your-change)
+6. [Communicate (pt2)](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#communicate-1)
 
 ### Communicate
 
@@ -40,8 +42,42 @@ If you haven't contributed to a GitHub project before, you can use these steps t
 
 ### Keep it Small
 
+Always try to keep your changes small and focused. We would much rather review multiple smaller PRs than review one giant PR. Some good rules of thumb are:
+
+* **Fix one problem.** Don't try to tackle multiple issues at once.
+* **Limit the scope.** Usually a PR should take < 8hrs (depending on your familiarity with the codebase).
+* **Use commits.** If your PR feels a little big, split the changes into logical groups using git commits.
+
+
 ### Keep it Clean
+
+Style is important to us in this repository because it makes the project easier to maintain in the long run. Be sure to read the styleguide for your specific category of project before you get to work:
+
+* [Plugin styleguide]
+* [Example styleguide]
+* [Codelab styleguide]
+
+If you are writing a plugin you should also read through the [Guidelines on Using Blockly APIs].
 
 ### Test your Change
 
+Before you put up a PR you should always test your changes are working, so that you don't have to go back and fix things later. Here are some ideas for testing the different categories of projects:
+
+* For **plugins** you should write **automated mocha tests** covering your changes.
+* For **examples** you should **manually test** all of your demonstrated functionality.
+* For **codelabs** you should **run through** the entire tutorial and **test any example code** you provide.
+
 ### Communicate
+
+This is the last and argueably the most important part of creating a PR! Writing up the summary.
+
+This is your chance to show the team how well you've followed the above steps, and how excited you are about getting your change in. Writing a great PR summary also helps other developers review your changes, making it more likely that it will get accepted faster!
+
+Your summary should include things like:
+* What issue your PR is related to.
+* What change your PR adds.
+* How you tested your change.
+* Anything you want reviewers to scrutinize.
+* Any other information you think reviewers need.
+
+If you follow the PR template when your create your request you should be good to go! Just remember to be as **concise** and **complete** as possible.
