@@ -5,7 +5,7 @@ A plugin is a self-contained piece of code that adds functionality to Blockly. P
 ### What makes a good plugin?
 Great first party plugins have obvious use cases, are general-purpose, are stable, and are easy to use. Third party plugins may be more complex, more experimental, or more targeted.
 
-For instance, a field for setting motor speed could be used in many robotics projects. On the other hand, a field for editing your a specific object defined by your database schema is better as a third party plugin.
+For instance, a field for setting motor speed could be used in many robotics projects. On the other hand, a field for editing a specific object defined by your database schema is better as a third party plugin.
 
 ### First party criteria
 First party plugins **must** meet these requirements:
@@ -37,7 +37,7 @@ In addition to the basic feature request information, a plugin suggestion should
 - Screenshots, GIFs, or mock-ups if the plugin includes UI features.
 - An explanation of why it should be a [first-party plugin](https://github.com/google/blockly-samples/wiki/First-Party-Plugin-Criteria) rather than a third-party plugin.
 
-The Blockly team reviews suggestions as they comes in and either closes the issue or adds the [status: discussion](https://github.com/google/blockly-samples/labels/status%3A%20implementation) label.
+The Blockly team reviews suggestions as they come in and either closes the issue or adds the [status: discussion](https://github.com/google/blockly-samples/labels/status%3A%20implementation) label.
 
 ## Discussion
 
