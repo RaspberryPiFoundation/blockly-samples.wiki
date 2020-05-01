@@ -1,6 +1,6 @@
 <!--- TODO: Add links to example & codelab guidelines once they exist. -->
 
-All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be adressed!
+All great projects are built on user feedback. In the case of this repository we use GitHub issues to track feedback. This page details how to write an issue that is easy for a developer to read and respond to, which makes it more likely that your bug report/feature request will be addressed!
 
 #### Contents
 * [Questions](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue#question-question)
@@ -96,4 +96,4 @@ Thank you for your interest in submitting a feature request, and happy issue wri
 
 #### What's Next?
 
-If you just submited a request for a **new plugin** you can see the [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) page for information about what happens next, and the process your feature request will go through.
+If you just submitted a request for a **new plugin** you can see the [Adding a Plugin](https://github.com/google/blockly-samples/wiki/Adding-A-Plugin) page for information about what happens next, and the process your feature request will go through.
