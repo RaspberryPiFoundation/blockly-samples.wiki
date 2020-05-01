@@ -1,19 +1,13 @@
 :interrobang: Needs Review :interrobang: 
 
-* :octopus: This page turned into an invitation to write a codelab + a general collection of tips and guiding questions.
-   * :grey_exclamation: I think it really works! I especially like the section on "Structure". I think it will help people organize their thoughts.
-
-* :grey_exclamation: Jsyk I changed some header ephasis and added some more links to the process section. As always: feel free to change/revert.
-
 * :grey_question: Do you have any guidelines for content? For example: no tutorials involving hacks/monkey patching, no tutorials involving third party plugins, etc. If there are I think the "What makes a great codelab?" section would be a good spot to put them.
+  - :octopus: Not yet, but I'll keep that in mind as a place to put them.
 
 * :grey_question: I feel like a total teacher when I say this, so I kinda don't even want to mention it lol. But could you change Writing style > "Avoid walls of text or walls of code." from negative emphasis to positive emphasis? All of your other tips are so positive and motivational, this is the only one that doesn't match.
-
-* :grey_question: I'm not immediately sure what the "You decide" in "Step ten: [You decide]" signfies. Could you clarify? I think you're trying to say "you decide how many steps your codelab should be" but because the brackets were used earlier to mean [you put in a description] I think it's throwing me off.
-
-* :grey_question: How would you feel about bumping code style section up so it's right below writing style? Or alternatively bumping writing style down? I think they'd be happier together.
+  - :octopus: Done, and I added a few other things there.
 
 * :grey_exclamation: Overall, I really like this page! I think focusing on giving people tips was the right approach. It really makes me want to write a codelab! haha
+  - :octopus: I think some of your blog posts could turn into codelabs fairly easily.
 
 ***
 
@@ -36,6 +30,8 @@ If you have an idea for a codelab, you can tell us about it by making a [feature
 
 The rest of this page is a set of tips and questions to guide you through writing a codelab.
 
+:arrow_right: Check out [Technical Writing One](https://developers.google.com/tech-writing/one) for a quick introduction to technical writing.
+
 ### Audience
 
 - Who is the target reader?
@@ -46,11 +42,6 @@ The rest of this page is a set of tips and questions to guide you through writin
 
 - What is the minimum setup required for the user to run your code?
 
-### Writing style
-
-- Use a conversational writing style.
-- Avoid walls of text or walls of code.
-
 ### Structure
 
 As with any writing, start with an outline. This is a good structure for most codelabs:
@@ -60,13 +51,13 @@ As with any writing, start with an outline. This is a good structure for most co
   - What you'll build
   - What you need to know
   - Setup instructions
-- Step one: [A clear description]
+- Step one: [Title goes here]
   - Explanation/motivation
   - Code sample
   - Expected results
   - (Optional) More explanation
 - ...
-- Step ten: [You decide]
+- Step ten: [Title goes here]
 - Summary
   - What you learned
   - What you built
@@ -74,6 +65,15 @@ As with any writing, start with an outline. This is a good structure for most co
   - Link to completed code (if available)
 
 While you can have more than ten steps, if you're hitting twenty you should consider breaking it into two codelabs.
+
+### Writing style
+
+- Use a conversational writing style.
+- Use headings to make the organization clear.
+- Use bulleted lists to break up walls of texts.
+- State "what" before "how".
+  - For instance: "Click x to save" instead of "To save, click x".
+- Use images and gifs!
 
 ### Code style
 
