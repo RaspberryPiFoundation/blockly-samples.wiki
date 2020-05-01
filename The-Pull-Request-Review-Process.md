@@ -1,10 +1,12 @@
-:warning: :construction: This page is under construction! :construction: :warning:
+:interrobang: Needs review :interrobang:
 
 ---
 
-You've already completed one massive hurtle by [writing your PR](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request). Now it goes through the next step which is the review process.
+You've already conquered one massive hurtle by [writing your PR](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request). Now it goes through the next step which is the review process.
 
-We believe that code improves as you gather diverse perspectives. Because of this all code goes through a review process to make sure it was seen by *at least* two people (you and your reviewer). Remember that everything your reviewer says is in the service of making the code better. Getting very few comments on a PR, or getting very many comments on a PR **does not reflect you personally**. You and your reviewer are working together to make your change as good as possible.
+We believe that code improves as you gather diverse perspectives. Because of this all code goes through a review process to make sure it was seen by *at least* two people (you and your reviewer).
+
+Remember that everything your reviewer says is in the service of making the code better. The number of comments on your PR **does not reflect you personally** (not when it's very small or nor when it's very large). You and your reviewer are working together to make your change as good as possible.
 
 The PR review process goes through a few stages:
 
@@ -30,7 +32,9 @@ The discussion phase is your chance to give feedback to the feedback. Maybe one 
 
 The revision phase is where you get to make changes to your PR. Usually these changes are a result of something your reviewer has said in the feedback phase. Make sure that even when you're doing revision you're following the best-practices laid out in [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#keep-it-clean).
 
-The revision phase often happens at the same time as the discussion phase.
+Once you have completed your revisions it can be helpful to `@` your reviewer asking them to take another look. 
+
+Also note that the revision phase often happens at the same time as the discussion phase.
 
 ## Repeat
 
