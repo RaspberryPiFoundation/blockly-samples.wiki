@@ -14,11 +14,13 @@ TODO: Add links to styleguides & blockly api guidelines
 
 * :octopus: In the page on writing a codelab I wrote a short section on writing style, said code should follow the google style guide, and added a link to [Technical Writing One](https://developers.google.com/tech-writing/one) so that we don't have to rewrite everything they've said about good technical writing.
 
+* :octopus: Suggestion: put the list of steps in "Get Set Up" into a collapsed/detail section. That makes the page read more smoothly, while still keeping the information easily accessible.
+
 ---
 
-Pull requests are like life blood of a repository, they keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
+Pull requests are like life blood of a repository. They keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
 
-What follows are a few steps you can take to make sure you create the best PR possible.
+Here are steps you can take to make sure you create the best PR possible.
 1. [Communicate](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#communicate)
 2. [Get Set Up](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#get-set-up)
 3. [Keep it Small](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#keep-it-small)
@@ -32,7 +34,7 @@ Before you jump in and start writing code, it's helpful to communicate with the 
 
 If there is an issue you are interested in, which is in your [jurisdiction](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels#jurisdiction) and has the correct [status](https://github.com/google/blockly-samples/wiki/Finding-a-Good-Issue:-Labels#status), the communication is simple! Just put a comment on the issue saying you're going to start to work on it. This makes sure that we don't have multiple people working on the same thing.
 
-Alternatively, if you have an idea which is not covered by an issue, please [write one up](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue) before you begin work. This gives the team a chance to discuss how best to build out the change *before* you start building. So it will save you work in the long run.
+If you have an idea which is not covered by an issue, please [write one up](https://github.com/google/blockly-samples/wiki/How-to-Write-a-Good-Issue) before you begin work. This gives the team a chance to discuss how best to build out the change *before* you start building, which saves you work in the long run.
 
 ### Get Set Up
 
@@ -63,11 +65,13 @@ Always try to keep your changes small and focused. We would much rather review m
 
 ### Keep it Clean
 
-Style is important to us in this repository because it makes the project easier to maintain in the long run. Be sure to read the styleguide for your specific category of project before you get to work:
+Why care about code style? We're in it for the long term, and consistent style makes maintenance easier. Style refers to how you name your variables, but also covers how you structure your code, write comments, and more. Where possible we use tools such as eslint to automate style checks.
 
-* [Plugin styleguide]
-* [Example styleguide]
-* [Codelab styleguide]
+Be sure to read the style guide for your specific category of project before you get to work:
+
+* [Plugin style guide]
+* [Example style guide]
+* [Codelab style guide]
 
 If you are writing a plugin you should also read through the [Guidelines on Using Blockly APIs].
 
@@ -75,15 +79,15 @@ If you are writing a plugin you should also read through the [Guidelines on Usin
 
 Before you put up a PR you should always test that your changes are working, so that you don't have to go back and fix things later. Here are some ideas for testing the different categories of projects:
 
-* For **plugins** you should write **automated mocha tests** covering your changes.
-* For **examples** you should **manually test** all of your demonstrated functionality.
-* For **codelabs** you should **run through** the entire tutorial and **test any example code** you provide.
+* For **plugins**: write automated mocha tests covering your changes.
+* For **examples**: manually test all of your demonstrated functionality.
+* For **codelabs**: run through the entire tutorial in a clean environment and test any example code you provide.
 
 ### Communicate
 
 This is the last and arguably the most important part of creating a PR! Writing up the summary.
 
-This is your chance to show the team how well you've followed the above steps, and how excited you are about getting your change in. Writing a great PR summary also helps other developers review your changes, making it more likely that it will get accepted faster!
+Writing a great PR summary helps other developers review your changes, making it more likely that it will get accepted faster!
 
 Your summary should include things like:
 * What issue your PR is related to.
