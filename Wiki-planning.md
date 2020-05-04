@@ -41,6 +41,7 @@ We will likely need more process but this is a start.
      - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
      - :octopus: Reviewed, added a suggestion about one section, and tweaked some wording. 
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
+- [Guidelines on using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
 
 ### In progress
 
@@ -48,9 +49,6 @@ We will likely need more process but this is a start.
 - Compatibility for plugins
   - Should work on all major browsers
   - Use browserslist section in package.json
-- Guidelines on using Blockly APIs
-  - Don't use private or package functions
-  - If you need a private API, discuss it with the Blockly team + list private APIs used in your README
 - Welcome page
   - It's currently very empty.
 - Updates to contributing.md
