@@ -39,6 +39,7 @@ We will likely need more process but this is a start.
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
   - :kangaroo: Reviewed, added comment RE style guide
      - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
+     - :octopus: Reviewed, added a suggestion about one section, and tweaked some wording. 
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 
 ### In progress
