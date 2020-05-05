@@ -1,5 +1,7 @@
 :interrobang: Needs review :interrobang: 
 
+* :grey_exclamation: Content looks great! Just one style question: It feels like the table formatting is letting us down a bit with the wrapping, did you try any other options? I'm not sure if anything else would be better though :/
+
 ***
 ## Overview
 
@@ -7,7 +9,7 @@ Consistent plugin names are helpful for organizing and searching plugins, and fo
 
 This page lists our standard plugin naming conventions. If your plugin doesn't fit in any of the categories, use the generic plugin naming format at the end of the page.
 
-Add the suggested tags in your `package.json` to make it easier to find your plugin on npm.
+We recommend you add the suggested tags in your `package.json` to make it easier to find your plugin on npm.
 
 ## Plugin types
 
