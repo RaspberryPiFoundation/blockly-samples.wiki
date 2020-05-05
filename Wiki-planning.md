@@ -40,6 +40,7 @@ We will likely need more process but this is a start.
   - :kangaroo: Reviewed, added comment RE style guide
      - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
      - :octopus: Reviewed, added a suggestion about one section, and tweaked some wording. 
+       - :grey_exclamation: Suggestion accepted! Ready for another look (5/4, 18:17)
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
   - :grey_exclamation: Reviewed, content looks great! (5/4, 18:06)
 - [Guidelines on using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
