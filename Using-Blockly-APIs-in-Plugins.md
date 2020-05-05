@@ -19,6 +19,8 @@
 
 * :grey_exclamation: Again, I really like this, the FAQ was a great idea. This wiki is starting to look sweet!
 
+* :dolphin: lgtm, not sure if it is worth it to mention/link to where people can find information on preferred usage for deprecated code.
+
 ***
 
 
