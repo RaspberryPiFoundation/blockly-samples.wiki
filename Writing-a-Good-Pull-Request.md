@@ -1,6 +1,6 @@
 :interrobang: Needs review :interrobang:
 
-TODO: Add links to styleguides & blockly api guidelines
+TODO: Add links to styleguides
 
 * :kangaroo: RE: style guide section, I think its hard to set a style guide for example code as different ecosystems have different patterns, Codelabs too, it's markdown, little style guidance there. For plugins, definitely worth mentioning that we abide by the Google JavaScript style guide: https://google.github.io/styleguide/jsguide.html
 
@@ -12,13 +12,16 @@ TODO: Add links to styleguides & blockly api guidelines
 
      [Edit: Rachel beat me to it haha]
 
-* :octopus: In the page on writing a codelab I wrote a short section on writing style, said code should follow the google style guide, and added a link to [Technical Writing One](https://developers.google.com/tech-writing/one) so that we don't have to rewrite everything they've said about good technical writing.
+   * :octopus: In the page on writing a codelab I wrote a short section on writing style, said code should follow the google style guide, and added a link to [Technical Writing One](https://developers.google.com/tech-writing/one) so that we don't have to rewrite everything they've said about good technical writing.
+
+   * :grey_exclamation: Ok I've updated that section with all the links we currently have available. =)
 
 * :octopus: Suggestion: put the list of steps in "Get Set Up" into a collapsed/detail section. That makes the page read more smoothly, while still keeping the information easily accessible.
+  * :grey_exclamation: Good idea! That section kind of annoyed me cuz it was so bold, but only important for certain people. The dropdown makes it much better.
 
 ---
 
-Pull requests are like life blood of a repository. They keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
+Pull requests are like the life blood of a repository. They keep everything healthy and moving. This page details how to create a PR that is complete and easy to review, which makes it more likely that your PR will get merged!
 
 Here are steps you can take to make sure you create the best PR possible.
 1. [Communicate](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request#communicate)
@@ -41,6 +44,9 @@ If you have an idea which is not covered by an issue, please [write one up](http
 If you've contributed to a GitHub repository before, the process for getting set up will be familiar to you. It's important to note that in this repo we work off of the **master** branch. This is different than the [Blockly core repo](https://github.com/google/blockly), where work is done off of develop.
 
 If you haven't contributed to a GitHub project before, you can use these steps to get started:
+<details>
+<summary>Steps</summary>
+
 1. **Fork and clone the blockly-samples repository.** GitHub has a wonderful tutorial about [forking a repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo#fork-an-example-repository). To apply it to blockly-samples, just replace every instance **octocat/Spoon-Knife** with **google/blockly-samples**.
 2. **Sync your fork with this repo.** GitHub provides a tutorial for [syncing a fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) as well.
 3. **Create a new branch** by running the below command in a terminal. The name should help you remember what you're working on.
@@ -53,6 +59,8 @@ If you haven't contributed to a GitHub project before, you can use these steps t
    git commit -am "My commit message"
    git push origin myBranchName
    ```
+
+</details>
 
 ### Keep it Small
 
@@ -71,9 +79,11 @@ Be sure to read the style guide for your specific category of project before you
 
 * [Plugin style guide]
 * [Example style guide]
-* [Codelab style guide]
+* [Codelab style guide](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab#writing-tips)
 
-If you are writing a plugin you should also read through the [Guidelines on Using Blockly APIs].
+If you are writing a plugin you should also read through the [Guidelines on Using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins).
+
+And if you are writing any JavaScript please follow the [Google JavaScript style guide](https://google.github.io/styleguide/jsguide.html).
 
 ### Test your Change
 
