@@ -37,13 +37,10 @@ We will likely need more process but this is a start.
 - [Plugin naming convention](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
   - :grey_exclamation: Reviewed, content looks great! (5/4, 18:06)
   - :octopus: Comment re: formatting: I tried going down to three columns but I think this actually has all the right information, and I like the tables for the parallel structure, so I'm going leave the formatting as-is.
+- [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
+  - :octopus: reviewed, and condensed the style guide section to point to the three links we have available.
 
 ### In review/ready for review
-- [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
-  - :kangaroo: Reviewed, added comment RE style guide
-     - :grey_exclamation: Responses from me and :octopus: RE RE style guide (5/1, 14:37)
-     - :octopus: Reviewed, added a suggestion about one section, and tweaked some wording. 
-       - :grey_exclamation: Suggestion accepted! Ready for another look (5/4, 18:17)
 - [Guidelines on using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
   - :grey_exclamation: Reviewed, a few questions, but looks really good! (5/4, 18:06)
   - :octopus: Updated (5/5, 13:40)
