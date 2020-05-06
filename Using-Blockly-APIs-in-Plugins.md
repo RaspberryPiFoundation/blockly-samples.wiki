@@ -18,6 +18,8 @@
 * :kangaroo: I think we should call out more scenarios where @protected is okay to use, the renderer situation (ie: subclass) I think is what most people are familiar with when they think of @protected visibility, but how about a block definition or a block extension, I think you should be able to access @protected properties there, as your "context" is similar to that of a subclass.
   - :octopus: Added at the top, and referenced throughout.
 
+* :grey_exclamation: Looks great! All of my questions are covered now. I especially like the new "this thing doesn't have any annotation" sections :D 
+
 ***
 
 
