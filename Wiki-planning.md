@@ -44,6 +44,7 @@ We will likely need more process but this is a start.
 - [Guidelines on using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
   - :grey_exclamation: Reviewed, a few questions, but looks really good! (5/4, 18:06)
   - :octopus: Updated (5/5, 13:40)
+  - :grey_exclamation: LGTM! (5/6, 14:27)
 
 ### In progress
 
