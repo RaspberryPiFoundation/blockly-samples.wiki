@@ -54,9 +54,9 @@ Why care about code style? We're in it for the long term, and consistent style m
 
 In addition to eslint, please follow these guides:
 
-* The [Google JavaScript style guide](https://google.github.io/styleguide/jsguide.html).
+* [Google JavaScript style guide](https://google.github.io/styleguide/jsguide.html).
 * [Guidelines on Using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
-* [The Codelab style guide](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab#writing-tips)
+* [Codelab style guide](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab#writing-tips)
 
 ### Test your Change
 
