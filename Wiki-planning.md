@@ -39,12 +39,12 @@ We will likely need more process but this is a start.
   - :octopus: Comment re: formatting: I tried going down to three columns but I think this actually has all the right information, and I like the tables for the parallel structure, so I'm going leave the formatting as-is.
 - [Writing a Good Pull Request](https://github.com/google/blockly-samples/wiki/Writing-a-Good-Pull-Request)
   - :octopus: reviewed, and condensed the style guide section to point to the three links we have available.
+- [Guidelines on using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
+  - :grey_exclamation: Reviewed
 
 ### In review/ready for review
-- [Guidelines on using Blockly APIs](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
-  - :grey_exclamation: Reviewed, a few questions, but looks really good! (5/4, 18:06)
-  - :octopus: Updated (5/5, 13:40)
-  - :grey_exclamation: LGTM! (5/6, 14:27)
+- Welcome page
+- Updates to contributing.md
 
 ### In progress
 
@@ -52,20 +52,10 @@ We will likely need more process but this is a start.
 - Compatibility for plugins
   - Should work on all major browsers
   - Use browserslist section in package.json
-- Welcome page
-  - It's currently very empty.
-- Updates to contributing.md
-  - Not in the wiki, but should point more toward the wiki instead of having separate content.
 
 ### Needs decisions from Blockly team
-- What is a codelab?
-  - Included in 'writing a codelab'
-- Codelab style guide
-  - Included in 'writing a codelab'
 - What is an example?
 - Example style guide
-- First-party vs third-party plugins
-  - Discussed in "adding a plugin"
 - How to write and run tests for plugins
 - Style guide for plugins
 
