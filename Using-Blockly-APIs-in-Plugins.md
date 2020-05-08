@@ -1,28 +1,3 @@
-:interrobang: Needs Review :interrobang: 
-
-* :grey_question: If you can override public functions (not sure on that one) would it be worth it to give each annotation a separate "calling" and "overriding" section? I'm too tired to determine whether that would be overkill or not hehe
-  - :octopus: I didn't go that far, but did add a note on calling and overriding on each annotation.
-
-* :grey_question: How do you guys feel about protected properties that have public getters/setters? For example field [validator](https://github.com/google/blockly/blob/master/core/field.js#L54). Should plugin devs prioritize using the getters/setters? Or does it not really matter?
-  - :octopus: Added to FAQ
- 
-* :grey_exclamation: It might also be nice to include a note about functions that don't have annotations (default public) in case people run into them.
-  - :octopus: Added a wishy-washy answer here.
-
-* :grey_exclamation: Oh and on that note! Maybe a link to core blockly as well? https://github.com/google/blockly/tree/master/core Although that might overwhelm people haha
-  - :octopus: I think by the time they get to this page they know where the core code is.
-
-* :dolphin: lgtm, not sure if it is worth it to mention/link to where people can find information on preferred usage for deprecated code.
-  - :octopus: Added
-
-* :kangaroo: I think we should call out more scenarios where @protected is okay to use, the renderer situation (ie: subclass) I think is what most people are familiar with when they think of @protected visibility, but how about a block definition or a block extension, I think you should be able to access @protected properties there, as your "context" is similar to that of a subclass.
-  - :octopus: Added at the top, and referenced throughout.
-
-* :grey_exclamation: Looks great! All of my questions are covered now. I especially like the new "this thing doesn't have any annotation" sections :D 
-
-***
-
-
 # Introduction
 This page describes best practices for calling functions and accessing properties in core Blockly.
 
