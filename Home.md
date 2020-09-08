@@ -12,6 +12,7 @@ Welcome to the blockly-samples wiki!
 - [Plugin Naming Conventions](https://github.com/google/blockly-samples/wiki/Plugin-Naming-Conventions)
 - [Plugin Publishing](https://github.com/google/blockly-samples/wiki/Plugin-Publishing)
 - [Using Blockly APIs in Plugins](https://github.com/google/blockly-samples/wiki/Using-Blockly-APIs-in-Plugins)
+- [Debugging with Blockly and blockly-samples](https://github.com/google/blockly-samples/wiki/Debugging-with-Blockly-and-blockly-samples)
 
 ## Codelabs
 - [Writing a Codelab](https://github.com/google/blockly-samples/wiki/Writing-a-Codelab)
