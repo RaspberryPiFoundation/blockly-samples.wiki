@@ -59,7 +59,6 @@ You can use the advanced playground (in core Blockly) to debug your plugin. Usin
 
     ```
     $ npm run build
-    $ npm run package
     $ cd dist
     $ pwd
     ```
@@ -75,4 +74,4 @@ You can use the advanced playground (in core Blockly) to debug your plugin. Usin
       
 1. Open the advanced playground in the browser to test your plugin.
 
-When you make changes in blockly, you only need to refresh. When you make changes to your plugin, you'll need to rebuild and repackage it.
+When you make changes in blockly, you only need to refresh. When you make changes to your plugin, you'll need to re-run `npm run build`.
